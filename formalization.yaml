@@ -1,0 +1,2639 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics, 2023–2025. Which operations survive changes of representation?
+  description: A real pair can encode a base with an elasticity, two ordered endpoints or a set of attainable readings. These
+    interpretations agree on some examples and separate on closure, associativity and distributivity. We give legal counterexamples
+    for the pair rules, prove exact interval ranges, characterize universal distributivity for a fixed interval multiplier
+    and determine the attainable range of a constant-coefficient differential equation. Four exponential spirals meet at one
+    parameter exactly when their initial radii form a geometric progression. In a separate slider model the continuous crossings
+    occur at indices 10 and 11, and a grid of hundredths misses both. Companion results examine changes of coordinates, transport
+    of operations and limits, matrix and spectral assumptions, local conservation, rates, digit samples, transformed series
+    and consistency tests for printed trace sums. The collection distinguishes general implications, conditional calculations
+    and counterexamples across 230 formal statements drawn from the 2023–2025 investigation.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  - math.NA
+  msc2020:
+  - 65G40
+  - 34A30
+  - 26A15
+  - 26A42
+  - 26A48
+  - 15A18
+  - 11M06
+  - 00A05
+sources:
+- title: Elastic Numbers as real pairs
+  type: other
+  location: 5 October 2023, private Elastic Mathematics conversation, assistant message 366377fb, lines 4–29
+  relationship: adapts
+  note: The record asks for tests of commutativity and associativity. Counterexamples and domain calculations are new checks
+    on its formulas. The source title is descriptive. The historical drafts were model-assisted and directed by Cassandra
+    Gustafson.
+- title: Interval sum, numerical e-AND and a scalar differential equation
+  type: other
+  location: 5 October 2023, private Elastic Mathematics conversation, assistant message 08fc5691, lines 8–35
+  relationship: adapts
+  note: The numerical product is distinguished from an event intersection. The differential equation is interpreted using
+    one constant choice from the interval and a common initial value. The source title is descriptive. The historical drafts
+    were model-assisted and directed by Cassandra Gustafson.
+- title: Multiplication at matching endpoints
+  type: other
+  location: 6 October 2023, private Elastic Mathematics conversation, assistant message 95a8ddd6, lines 28–45
+  relationship: adapts
+  note: This earlier formula multiplies the first components and the second components separately. Its failure of endpoint
+    order for signed inputs is tested on its own terms. The source title is descriptive. The historical drafts were model-assisted
+    and directed by Cassandra Gustafson.
+- title: Four-corner interval multiplication
+  type: other
+  location: 6 October 2023, private Elastic Mathematics conversation, assistant message 167af624, lines 8–52
+  relationship: adapts
+  note: The full attainable product range and its associative law are proved for ordered real intervals. The source title
+    is descriptive. The historical drafts were model-assisted and directed by Cassandra Gustafson.
+- title: Introduction to Interval Analysis
+  authors:
+  - Ramon E. Moore
+  - R. Baker Kearfott
+  - Michael J. Cloud
+  id: https://doi.org/10.1137/1.9780898717716
+  type: book
+  location: SIAM, 2009, chapters 2 and 4, especially section 4.1
+  relationship: background
+  note: The range interpretation of interval arithmetic and the laws of the interval operations are classical. This book gives
+    mathematical context and is not the historical source of the archived wording.
+- title: Elastic Mathematics conversation and manuscript records for Foundations
+  location: Private archive of Cassandra Gustafson, 2023. See alignment for each record prefix and source line, and declaration-map.csv
+    for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Mappings
+  location: Private archive of Cassandra Gustafson, 2023, 2025. See alignment for each record prefix and source line, and
+    declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Matrices
+  location: Private archive of Cassandra Gustafson, 2023. See alignment for each record prefix and source line, and declaration-map.csv
+    for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Spirals
+  location: Private archive of Cassandra Gustafson, 2023, 2024, 2025. See alignment for each record prefix and source line,
+    and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Rates
+  location: Private archive of Cassandra Gustafson, 2023, 2024, 2025. See alignment for each record prefix and source line,
+    and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for PhysicalModels
+  location: Private archive of Cassandra Gustafson, 2023, 2024. See alignment for each record prefix and source line, and
+    declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Coordinates
+  location: Private archive of Cassandra Gustafson, 2025. See alignment for each record prefix and source line, and declaration-map.csv
+    for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Elastic Mathematics conversation and manuscript records for Series
+  location: Private archive of Cassandra Gustafson, 2024, 2025. See alignment for each record prefix and source line, and
+    declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant drafts, code and
+    retrieved text. Dates of retrieval may differ from composition dates. A message role does not establish authorship of
+    quoted content.
+- title: Associativity of pairwise interval addition
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-06, user role, aaa2322b, lines 249, 258, 279, 289–317, 632
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Uniqueness of the value versus bijectivity
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-07, user role, aaa2fa71, lines 34–37, 38–42, 49–50
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: The equivalence in the proposed elastic group
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-07, assistant role, 736fe667, lines 8–16, 27–30
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Two real arithmetic preservation equations
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-11, tool role, 5091a1bc, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Real arithmetic rigidity in the assistant summary
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-11, assistant role, 9a8eef42, lines 10–11, 12
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Finite Fibonacci observations
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, assistant role, 02b3912b, lines 34–44
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Elastic Fibonacci recurrence
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, assistant role, e2b1a009, lines 32–38
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Simultaneous equality for the four listed rates
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, user role, 76fa73e7, lines 6–11, 11
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Shape of the reported quadratic
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-16, user role, de0cf5b7, lines 35
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: First law as a differential condition
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-26, user role, cf607ffb, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: First law as a differential condition
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-26, user role, 7245c837, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Pointwise upper bound and quantifier order
+  type: other
+  location: Elastic Mathematics private archive, 2024-06-11, user role, 8ad98fbb, lines 25–29
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Critical time formula
+  type: other
+  location: Elastic Mathematics private archive, 2024-06-21, user role, d6f37c2f, lines 4
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: An unfixed density offset
+  type: other
+  location: Elastic Mathematics private archive, 2024-08-16, assistant role, 4b4e9de1, lines 27–33
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Phase on the twenty samples
+  type: other
+  location: Elastic Mathematics private archive, 2024-11-18, user role, 650b0294, lines 14, 20–22, 21–22, 25–27, 80–84
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Radial colour normalization
+  type: other
+  location: Elastic Mathematics private archive, 2025-05-10, assistant role, fc4a83da, lines 4
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+- title: Series consistency at α=0
+  type: other
+  location: Elastic Mathematics private archive, 2025-09-17, assistant role, b0019f07, lines 18–19, 24–25, 30–31, 55–60, 60,
+    70–71
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation and does
+    not settle the authorship of pasted material.
+related_formalizations:
+- id: https://github.com/SalienceCassandra/palomar-elastic-2023-2025/tree/49e64a21ba22a6e1d0a3a91817bbea6b713c8577
+  relationship: builds-on
+  note: This is the consolidated edition of the two public proof files in the linked revision. All 192 root declarations and
+    all 38 Further declarations appear here in one comparison. The full solution is present locally. The earlier source is
+    cited for provenance and is not an imported dependency.
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: Fourteen modules of a retrospective Lean analysis supplied the first 192 proof blocks. The dated mathematical material
+    predates the Lean translations. The source map records the earlier module and line where available.
+status:
+  scope: Each claim uses the definitions and hypotheses displayed in its Lean declaration. Some proofs refute a proposed generalization
+    or test an exact numerical example. The collection does not claim exhaustive formalization of the historical archive,
+    priority for classical facts, or unconditional solutions of conjectures mentioned in those materials.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Source23.rational_continuity_impossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.doubled_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.threshold_one
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.trace_and_determinant
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.center_band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.union_expands
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.unique_image
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.unique_image_insufficient
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.factorization_counterexample
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.binomial_discrepancy
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.typed_closure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.continuity_does_not_supply_preimages
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.typed_associativity_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.edgeless_graph
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.conflicting_membership
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.irrational_translation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.determinant_sum
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.det_and_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.residual_null
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.projection_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.cholesky_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.cholesky_necessity_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.equality_spectrum_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.qr_iteration_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.power_axis
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.early_rules
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.early_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.paired_is_not_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.ordinary_power_sets
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.singleton
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.midpoint
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.difference
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.overlap
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.exponential
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.interval_identities
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.no_additive_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.no_multiplicative_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.real_outputs
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.swap_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.determinant_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.cramer_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.open_operations
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.sum_bound
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.signed_bound_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.probability
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.fundamental
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.derivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.superposition_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.rank_varies
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.transpose_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.determinant_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.determinant_guard
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.singular_perturbation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.orthogonality_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.set_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.elastic_and
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.parity_does_not_determine_thirteen
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.group_claim
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.rational_distance
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.derivative_commutation_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.primitive_commutation_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.disjoint_probability_ranges
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.transpose_step_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.invalid_probability_band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.qr_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.lu_existence_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.lu_unique_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.lp_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.minimax_direction_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.pure_nash_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.scalar_closure_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.product_rank
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.superposition_nonunique
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.elastic_lines
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.triangle_area_bounds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.November.coverageStep
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.November.compatibilityStep
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.November.lastCalculation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.November.affineLine
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_commutes
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_commutes
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_domain
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_not_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_associativity_refuted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_associativity_refuted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.both_groupings
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.real_interval_ranges
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.real_interval_laws
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.probability_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.solution_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.endpoint_bounds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.attainable_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Continuum.nonzero_first_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Continuum.balanced
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Continuum.definition_and_conservation_insufficient
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Continuum.compatible_profile
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.rounded_seconds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.positive_phase
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.afterLarger
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.flatImpossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.firstPrintedIndex
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.aboveFromFive
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.cubeAtTwo
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.logdetPrinted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.fiveNotSampled
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.liftDifference
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Cost.modulation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberScale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberBand
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberDerivative
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberClamp
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberClampedScale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.EarlyView.septemberClampedOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.entireTest
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.lineValue
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.linePositive
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.positiveDoesNotMeanOne
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.stripZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.exponentSplit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ElasticZeta.noPoleAtOneForTwo
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.sequence_limit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.order_preserved
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.shift_allowed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.arithmetic_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.derivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.antiderivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.oct6_first_range
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.oct6_second_range
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.centered_digits
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.range_counts
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.alpha_channel
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.frame_schedule
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.ode_alternatives
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.matrix_claim_fails
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.printed_time_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.sample_count
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.fibonacci_last_digit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.compass_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.turning_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.rotation_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.subscript_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.highlight_indices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.shell_size
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.Source25.digit_scale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.diagonalLimit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.binomialMass
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.noPeriodicBooths
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.successorZeta
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.shellOutside
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.mayEndpoints
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.depthRadius
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.exponentMismatch
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.regularAtOne
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.positivityNotIdentity
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.offLineZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Further.gapTest
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.continuousLabels
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.finiteEncodingImpossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.equalRuntimes
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.pitch
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.LogScale.curvatureFailure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.LogScale.amplitudeAtZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.LogScale.susceptibilityFailure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.radialDifference
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.fixedAngularGap
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.radialIntegral
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.amplitudeDerivative
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.triangleStep
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.positiveResponse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.incorrectAntiderivative
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.failedIncrementBound
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.radialIsNotArc
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.inverseFailure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.helixEnd
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.vanishingRadius
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.varianceCollision
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.repeatedSample
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.seriesDiverges
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.invalidLambdaValue
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.negativeLengthMass
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Spiral.sampledTurnImpossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.gap_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.june_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.gershgorin
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.conditional_nonzero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.conditional_limit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.reported_hours
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.reported_memory
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.YangMills.plot_can_decrease
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.endpoint_identities
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.endpoint_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.distributive_inclusion
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.full_distributivity_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.unique_output_test
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.single_output
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.transported_laws_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.real_arithmetic_dichotomy
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.difference_law
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.displayed_quadratic
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.equal_radius_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.four_at_one_parameter
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.four_intersection_criterion
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.first_law_consequence
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.second_law_consequence
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.all_products_equivalent
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.branches_agree
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.unobserved_successor
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.parameter_independent
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.pointwise_bound
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.free_offset
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.zeroSetting
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.phase
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.envelope
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.strictlyRises
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.logarithmicBand
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.smallIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.outerIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.switchingIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.realEquality
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.stepCrossing
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.noGridEquality
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.doubling
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.growth
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.printedPairs
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.reportedErrors
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.rmsOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.colourRange
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include contributions from the
+      user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical steps into Lean, check
+      proofs and counterexamples, and report mismatches with the historical text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions. OpenAI models
+    supplied substantial mathematical text, statement extraction, Lean translations, proof scripts, explanatory prose and
+    packaging. The project attribution does not imply human authorship of each passage. The combined edition joins the public
+    proof files, updates the declaration locations and adds a comparative explanation. The statements and proofs keep their
+    original hypotheses.
+fidelity:
+  divergences: The pair results use the printed reading after each operation. All interval statements requiring order have
+    explicit hypotheses. The scalar ODE fixes one real coefficient per trajectory. No theorem about arbitrary variable coefficients,
+    statistical independence or machine rounding is claimed. Each result uses its displayed operations and domains. Several
+    checks establish a finite witness or a single algebraic implication. No uniform formalization of all proposed elastic
+    structures is assumed. Several records postulate rather than derive continuity. The May 2025 retrieval carries an earlier
+    manuscript date. Sections on prescribed limits, ordering and commutation have their own hypotheses. The examples test
+    the exact algebraic conditions written in each statement. They do not establish instability or failure of properly specified
+    numerical algorithms. The cases concern coordinates, integrals with fixed limits, or sample indices as stated. They make
+    no inference about prime distributions, timing or empirical performance. The real formulas use exact arithmetic. They
+    are mathematical checks on written expressions, with no certification of measured execution, complexity class separation
+    or performance of machine learning. No construction of a quantum field theory or proof of a Yang–Mills mass gap is claimed.
+    A uniform lower bound appears only as a hypothesis. The continuum examples test a specified residual as a positive parameter
+    approaches zero. The statements apply only to the specified arrays, constants, integer indices and exact real formulas.
+    They do not assert statistical independence, infer a hidden sequence or predict unseen digits. The zero witnesses use
+    preimages of classical trivial zeros. The successor result assumes a natural-number index increasing at every step. No
+    classical hypothesis on nontrivial zeta zeros, prime distribution or limiting gap law is proved or refuted. The original
+    manuscripts include incomplete text extraction. Interpretations of ambiguous arithmetic are explicitly separated. The
+    four-arm result requires positive radii and one common real parameter. The chart analysis uses real sin and log, with
+    an ideal grid at exact hundredths, assuming zero as the lower bound. The trace-table test assumes a common sequence of
+    nonnegative trace powers at the two arguments for each pair. The physical and statistical examples test only the printed
+    mathematical inferences. The discussion of shared observations and interval widths in the README is a mathematical interpretation.
+    Any consequences derived there beyond the 230 named declarations are explicitly distinguished from formal results.
+review:
+  status: unchecked
+  notes: No independent human peer review is claimed. The retrospective Lean translations, interpretations of incomplete excerpts
+    and claims about source fidelity should be evaluated separately from proof verification.
+alignment:
+  statements:
+  - source: Original record and line references 544b6685:47. See Challenge.lean line 275, Solution.lean line 721.
+    lean: Source23.rational_continuity_impossible
+    module: Solution
+    status: proved
+    note: In the ordinary real topology the continuity set of a real function is a countable intersection of open sets. If
+      it contains every rational it is dense and must contain an irrational by the Baire theorem. Lean rules out the proposed
+      pattern.
+  - source: Original record and line references a17d6c35:14. See Challenge.lean line 283, Solution.lean line 743.
+    lean: Source23.doubled_step
+    module: Solution
+    status: proved
+    note: The branch formulas have exactly the same limits. Multiplication by two and its inverse preserve the punctured neighborhood
+      at zero. This works for every function without assuming either limit exists.
+  - source: Original record and line references a17d6c35:41. See Challenge.lean line 285, Solution.lean line 753.
+    lean: Source23.threshold_one
+    module: Solution
+    status: proved
+    note: The text requires the remainder to be strictly below the threshold. The remainder is one and the given threshold
+      is one. Strict comparison fails.
+  - source: Original record and line references 2df4550b:31; 2df4550b:56. See Challenge.lean line 287, Solution.lean line
+      756.
+    lean: Source23.trace_and_determinant
+    module: Solution
+    status: proved
+    note: With all eigenvalues of the realized matrix counted with algebraic multiplicity, the sum equals the trace exactly.
+      Lean uses the roots over an algebraically closed field. No new tolerance for ambiguous eigenvalues is derived.
+  - source: Original record and line references 76580362:38. See Challenge.lean line 289, Solution.lean line 761.
+    lean: Source23.center_band
+    module: Solution
+    status: proved
+    note: For a real eigenvalue the displayed containment is equivalent to a nonnegative radius. The same symbol occurs on
+      both sides. This is not an estimate of the movement under matrix perturbation.
+  - source: Original record and line references 1adeca6c:26; 9110a39e:34. See Challenge.lean line 290, Solution.lean line
+      763.
+    lean: Source23.union_expands
+    module: Solution
+    status: proved
+    note: Union with a new family always retains every member of the input. Thus the proposed formula permits enlargement
+      or equality and cannot express removal.
+  - source: Original record and line references 11efd086:10. See Challenge.lean line 292, Solution.lean line 767.
+    lean: Source23.unique_image
+    module: Solution
+    status: proved
+    note: The printed unique-output condition follows for every function merely by evaluating it at the input.
+  - source: Original record and line references 11efd086:10. See Challenge.lean line 293, Solution.lean line 770.
+    lean: Source23.unique_image_insufficient
+    module: Solution
+    status: proved
+    note: The constant zero map has a unique output for each real input and fails injectivity. The unique-output criterion
+      by itself cannot establish the heading.
+  - source: Original record and line references 65b10988:22. See Challenge.lean line 295, Solution.lean line 776.
+    lean: Source23.factorization_counterexample
+    module: Solution
+    status: proved
+    note: The preceding polynomial permits a leading coefficient other than one. For the real polynomial 2x, evaluation at
+      zero forces the single root parameter to be zero. At one the proposed product then equals one instead of two.
+  - source: Original record and line references fb14839e:44. See Challenge.lean line 297, Solution.lean line 785.
+    lean: Source23.binomial_discrepancy
+    module: Solution
+    status: proved
+    note: For the printed ordinary powers and real coefficients the discrepancy is exactly zero for every natural exponent.
+      The display supplies no altered multiplication procedure.
+  - source: Original record and line references 0f5ae09c:42. See Challenge.lean line 299, Solution.lean line 793.
+    lean: Source23.typed_closure
+    module: Solution
+    status: proved
+    note: The postulate already gives a map from two elements of the elastic type back to that type. Closure therefore follows
+      from the declared codomain.
+  - source: Original record and line references 0f5ae09c:51. See Challenge.lean line 300, Solution.lean line 796.
+    lean: Source23.continuity_does_not_supply_preimages
+    module: Solution
+    status: proved
+    note: The proof takes preimages of all elastic values. A continuous constant map into the reals has no preimage of one.
+      The preceding function type and continuity axiom therefore do not justify this step.
+  - source: Original record and line references 0f5ae09c:57. See Challenge.lean line 301, Solution.lean line 802.
+    lean: Source23.typed_associativity_failure
+    module: Solution
+    status: proved
+    note: The identity map on the reals is continuous and onto. The operation x+y+xy(x+y) is a closed, commutative operation
+      with zero identity. Grouping 1,1,2 gives 54 or 100. This tests the explicit postulates. The phrase about analogy with
+      addition names no additional laws.
+  - source: Original record and line references c34485ba:34. See Challenge.lean line 305, Solution.lean line 816.
+    lean: Source23.edgeless_graph
+    module: Solution
+    status: proved
+    note: The printed description requires a clique in the graph itself. For every proposed vertex count the empty edge relation
+      is symmetric and has no loops, and no two vertices form a clique. Taking c=2 suffices.
+  - source: Original record and line references ea19bcac:33. See Challenge.lean line 308, Solution.lean line 823.
+    lean: Source23.conflicting_membership
+    module: Solution
+    status: proved
+    note: The rational number zero and the integer zero are the same real. The two universal membership rules require both
+      inclusion and exclusion. This tests the simultaneous implications without giving either precedence.
+  - source: Original record and line references ea19bcac:10. See Challenge.lean line 310, Solution.lean line 832.
+    lean: Source23.irrational_translation
+    module: Solution
+    status: proved
+    note: For ordinary planar coordinates, translate the unit right triangle to A=(√2,√2). Both coordinates of A are irrational
+      and the squared distances are 1, 1 and 2. No alternative distance rule is stated here.
+  - source: Original record and line references fcb88662:30. See Challenge.lean line 322, Solution.lean line 853.
+    lean: Source23.determinant_sum
+    module: Solution
+    status: proved
+    note: No fixed finite sum tolerance works for all matrices. With A=B=(δ+1)I in size two, the discrepancy equals 2(δ+1)²
+      and exceeds δ. Allowing a tolerance chosen after seeing A and B would require a stated rule.
+  - source: Original record and line references fcb88662:50. See Challenge.lean line 323, Solution.lean line 863.
+    lean: Source23.det_and_inverse
+    module: Solution
+    status: proved
+    note: Every invertible real realization times its actual inverse gives identity exactly. The source states invertibility
+      for this property.
+  - source: Original record and line references 9e383127:16. See Challenge.lean line 325, Solution.lean line 867.
+    lean: Source23.residual_null
+    module: Solution
+    status: proved
+    note: With the one-entry identity and tolerance one the proposed null set contains 1 and excludes 1+1. It need not be
+      a linear space, so the basis and dimension steps cannot be used as stated.
+  - source: Original record and line references 8d1ae5b8:41. See Challenge.lean line 328, Solution.lean line 871.
+    lean: Source23.projection_failure
+    module: Solution
+    status: proved
+    note: On the full real line for input zero, both zero and one meet a unit tolerance around the exact projection, but only
+      zero minimizes distance. This refutes the inference that every allowed output is a minimizer.
+  - source: Original record and line references 5789a825:30. See Challenge.lean line 329, Solution.lean line 875.
+    lean: Source23.cholesky_failure
+    module: Solution
+    status: proved
+    note: For scalar one and tolerance 1/4, the two positive choices 1 and 1.1 both give acceptable squares.
+  - source: Original record and line references 5789a825:26. See Challenge.lean line 330, Solution.lean line 880.
+    lean: Source23.cholesky_necessity_failure
+    module: Solution
+    status: proved
+    note: With a unit error allowance, the scalar zero is within one of the square of the positive scalar one. Existence with
+      the stated tolerance cannot require strict positive definiteness.
+  - source: Original record and line references f4c89e4a:55. See Challenge.lean line 331, Solution.lean line 884.
+    lean: Source23.equality_spectrum_failure
+    module: Solution
+    status: proved
+    note: Take the zero matrix of size two and apply EN(x)=x+1 to each entry. Zero is an eigenvalue before the map. One is
+      not an eigenvalue afterward, as the characteristic determinant there is −1.
+  - source: Original record and line references 424f8c01:25. See Challenge.lean line 337, Solution.lean line 895.
+    lean: Source23.qr_iteration_failure
+    module: Solution
+    status: proved
+    note: The symmetric exchange matrix admits Q=A, R=I. Repeating this exact QR step gives A again. Both diagonal entries
+      remain zero while the determinant is −1, so zero is not an eigenvalue.
+  - source: Original record and line references f2cb72e2:26. See Challenge.lean line 340, Solution.lean line 911.
+    lean: Source23.power_axis
+    module: Solution
+    status: proved
+    note: For diag(2,1), the second coordinate vector is fixed by every normalized product. Its reported value is always one,
+      never the unique dominant value two. The source omits a condition on the starting vector.
+  - source: Original record and line references 95a8ddd6:40; 95a8ddd6:42. See Challenge.lean line 189, Solution.lean line
+      396.
+    lean: Source23.early_rules
+    module: Solution
+    status: proved
+    note: Without imposing an interval interpretation, coordinatewise addition commutes and associates, and matching-endpoint
+      multiplication distributes over it.
+  - source: Original record and line references 95a8ddd6:45. See Challenge.lean line 191, Solution.lean line 403.
+    lean: Source23.early_example
+    module: Solution
+    status: proved
+    note: With [2,3] and [1,2], the printed sum is [3,5] and the two-corner product is [2,6].
+  - source: Original record and line references 95a8ddd6:28. See Challenge.lean line 192, Solution.lean line 406.
+    lean: Source23.paired_is_not_closed
+    module: Solution
+    status: proved
+    note: Two ordered intervals can have a reversed pair of matching endpoint products.
+  - source: Original record and line references 2d250fe8:6. See Challenge.lean line 193, Solution.lean line 412.
+    lean: Source23.ordinary_power_sets
+    module: Solution
+    status: proved
+    note: For every finite ground set, each member has two membership choices. Lean checks the finite cardinal formula. Infinite
+      cardinal arithmetic is outside this statement.
+  - source: Original record and line references 6b20a243:6; 89eafcac:10; f6bbbcaf:6. See Challenge.lean line 194, Solution.lean
+      line 415.
+    lean: Source23.singleton
+    module: Solution
+    status: proved
+    note: A real r has the singleton interval [r,r]. This supplies the real-number part of the proposed existence axiom.
+  - source: Original record and line references 89eafcac:37. See Challenge.lean line 195, Solution.lean line 417.
+    lean: Source23.midpoint
+    module: Solution
+    status: proved
+    note: The midpoint lies in the interval and is equally distant from its endpoints. The archive supplies no sampling distribution
+      for an expectation.
+  - source: Original record and line references 68758538:22. See Challenge.lean line 196, Solution.lean line 421.
+    lean: Source23.difference
+    module: Solution
+    status: proved
+    note: Subtracting the highest second value gives the least difference and subtracting the lowest gives the greatest. Lean
+      constructs inputs for every intermediate real value.
+  - source: Original record and line references b18f33b0:10. See Challenge.lean line 197, Solution.lean line 431.
+    lean: Source23.overlap
+    module: Solution
+    status: proved
+    note: The overlap has lower endpoint max of the lowers and upper endpoint min of the uppers. It is empty exactly when
+      one input ends strictly before the other starts.
+  - source: Original record and line references f608fffb:9. See Challenge.lean line 199, Solution.lean line 439.
+    lean: Source23.exponential
+    module: Solution
+    status: proved
+    note: The ordinary exponential is continuous and increasing. Its image of [a,b] is exactly [exp(a),exp(b)].
+  - source: Original record and line references 6b20a243:13; f6bbbcaf:13. See Challenge.lean line 200, Solution.lean line
+      443.
+    lean: Source23.interval_identities
+    module: Solution
+    status: proved
+    note: The two specified arithmetic operations have [0,0] and [1,1] as identities. Right identities are checked here and
+      commutativity supplies the left identities.
+  - source: Original record and line references 6b20a243:14; f6bbbcaf:14. See Challenge.lean line 202, Solution.lean line
+      449.
+    lean: Source23.no_additive_inverse
+    module: Solution
+    status: proved
+    note: The interval [0,1] would need a summand [0,−1] to give [0,0]. Its endpoints would be reversed.
+  - source: Original record and line references 6b20a243:14; f6bbbcaf:14. See Challenge.lean line 203, Solution.lean line
+      456.
+    lean: Source23.no_multiplicative_inverse
+    module: Solution
+    status: proved
+    note: For [1,2] to multiply to [1,1], even the two products of its endpoints with the other lower endpoint would both
+      need to equal one. This is impossible.
+  - source: Original record and line references 9fd823c8:11; 9fd823c8:17. See Challenge.lean line 206, Solution.lean line
+      467.
+    lean: Source23.real_outputs
+    module: Solution
+    status: proved
+    note: A total real-valued function supplies EN(x) for each input.
+  - source: Original record and line references aff38d83:11; aff38d83:17; f4c89e4a:19; f4c89e4a:33. See Challenge.lean line
+      207, Solution.lean line 470.
+    lean: Source23.swap_failure
+    module: Solution
+    status: proved
+    note: The bijection that interchanges 0 and 1 and fixes every other real reverses this pair. Injectivity gives distinct
+      images, with no sign for their difference.
+  - source: Original record and line references aff38d83:43; f4c89e4a:59. See Challenge.lean line 208, Solution.lean line
+      485.
+    lean: Source23.determinant_failure
+    module: Solution
+    status: proved
+    note: Apply EN(x)=x+1 entrywise to the zero matrix of size two. The resulting all-ones matrix has determinant zero whereas
+      EN of the original determinant is one. The claimed transport of the spectrum is unsupported.
+  - source: Original record and line references aff38d83:45. See Challenge.lean line 209, Solution.lean line 492.
+    lean: Source23.cramer_failure
+    module: Solution
+    status: proved
+    note: In the single equation 1·x=2 with EN(t)=t+1, the displayed quotient is 3/2. It fails even though both denominators
+      are nonzero. This tests the stated equation with the already elastic entries as coefficients.
+  - source: Original record and line references e86cd2ee:29; e86cd2ee:35; e86cd2ee:43. See Challenge.lean line 210, Solution.lean
+      line 498.
+    lean: Source23.open_operations
+    module: Solution
+    status: proved
+    note: The topology axioms listed in 9fd823c8 give this operation for every topology. The separate expression U ± δ does
+      not by itself define a topology.
+  - source: Original record and line references 693645a3:29; ebf95631:17. See Challenge.lean line 213, Solution.lean line
+      503.
+    lean: Source23.sum_bound
+    module: Solution
+    status: proved
+    note: The two lower bounds add and so do the two upper bounds. The sum of the positive radii is positive.
+  - source: Original record and line references 693645a3:47; ebf95631:24. See Challenge.lean line 215, Solution.lean line
+      508.
+    lean: Source23.signed_bound_failure
+    module: Solution
+    status: proved
+    note: The proof gives cδ as a new positive bound for arbitrary real c. At c=−1 and δ=1 this becomes −1 and reverses the
+      bounds. This failure concerns the proposed radius.
+  - source: Original record and line references 4bd9060f:24. See Challenge.lean line 216, Solution.lean line 515.
+    lean: Source23.probability
+    module: Solution
+    status: proved
+    note: The proof explicitly uses p₁+p₂≤1. Subtracting two nonnegative radii preserves that bound. No probability model
+      is inferred beyond the stated inequality.
+  - source: Original record and line references b56f47e8:52. See Challenge.lean line 217, Solution.lean line 518.
+    lean: Source23.fundamental
+    module: Solution
+    status: proved
+    note: For any particular real-valued function meeting the stated continuity and antiderivative assumptions, the integral
+      equals the endpoint difference. No set-valued derivative is introduced.
+  - source: Original record and line references b56f47e8:26. See Challenge.lean line 219, Solution.lean line 523.
+    lean: Source23.derivative_failure
+    module: Solution
+    status: proved
+    note: The definition allows a real function plus a fixed unit shift. Shifting the map that interchanges zero and one preserves
+      its discontinuity. There is no derivative everywhere.
+  - source: Original record and line references 954cf0ba:38. See Challenge.lean line 220, Solution.lean line 530.
+    lean: Source23.superposition_failure
+    module: Solution
+    status: proved
+    note: Take the displayed residual tolerance as one for the linear operator y′. Each copy of y(x)=x has residual one everywhere.
+      Their sum has residual two at zero, outside the allowed band.
+  - source: Original record and line references 693645a3:58. See Challenge.lean line 222, Solution.lean line 538.
+    lean: Source23.rank_varies
+    module: Solution
+    status: proved
+    note: A single entry ranging from −1 to 1 permits both the zero and identity matrices, which have different ranks.
+  - source: Original record and line references 5e1c9833:27. See Challenge.lean line 223, Solution.lean line 543.
+    lean: Source23.transpose_product
+    module: Solution
+    status: proved
+    note: For each concrete square matrix pair the transposed product equals the reverse product of transposes exactly.
+  - source: Original record and line references 5e1c9833:62. See Challenge.lean line 224, Solution.lean line 546.
+    lean: Source23.determinant_product
+    module: Solution
+    status: proved
+    note: Ordinary determinant multiplication holds for every concrete square pair, including each pair of realized perturbations.
+      No additional numerical error estimate is proved.
+  - source: Original record and line references 12cf9ef5:25. See Challenge.lean line 225, Solution.lean line 549.
+    lean: Source23.determinant_guard
+    module: Solution
+    status: proved
+    note: If the absolute change in determinant is bounded strictly below the magnitude of the original determinant, a zero
+      perturbed determinant contradicts the strict bound.
+  - source: Original record and line references 12cf9ef5:9. See Challenge.lean line 227, Solution.lean line 556.
+    lean: Source23.singular_perturbation
+    module: Solution
+    status: proved
+    note: An invertible one-entry matrix [1] permits [0] within radius one. The property as stated lacks the determinant condition
+      used later in the proof.
+  - source: Original record and line references 12cf9ef5:49. See Challenge.lean line 229, Solution.lean line 563.
+    lean: Source23.orthogonality_failure
+    module: Solution
+    status: proved
+    note: The proposed same-radius bound fails already for a scalar. Replacing 1 by 1.1 changes the squared norm by 0.21,
+      exceeding 0.1.
+  - source: Original record and line references 2eb50f98:14; 2eb50f98:20. See Challenge.lean line 230, Solution.lean line
+      568.
+    lean: Source23.set_example
+    module: Solution
+    status: proved
+    note: The set {5,15} has two distinct members. The interaction condition never fires.
+  - source: Original record and line references 2eb50f98:27. See Challenge.lean line 232, Solution.lean line 576.
+    lean: Source23.elastic_and
+    module: Solution
+    status: proved
+    note: When both propositions are true the disjunction and conjunction agree. The other three Boolean cases keep the original
+      conjunction.
+  - source: Original record and line references 2eb50f98:54. See Challenge.lean line 233, Solution.lean line 579.
+    lean: Source23.parity_does_not_determine_thirteen
+    module: Solution
+    status: proved
+    note: The ordinary product is 12. Both 11 and 13 reverse its parity, so the stipulated parity change does not determine
+      13. Lean checks the two distinct odd candidates.
+  - source: Original record and line references fc33a69f:11; fc33a69f:16. See Challenge.lean line 236, Solution.lean line
+      585.
+    lean: Source23.group_claim
+    module: Solution
+    status: proved
+    note: Addition remains associative. Choosing b=e(a)−a satisfies the displayed inverse equation even though e(a) fails
+      the identity test.
+  - source: Original record and line references fc33a69f:38. See Challenge.lean line 238, Solution.lean line 593.
+    lean: Source23.rational_distance
+    module: Solution
+    status: proved
+    note: The ordinary distance between 1/2 and 3/2 is one. Its prescribed half is 1/2.
+  - source: Original record and line references 8231675d:29; 919b2c47:17. See Challenge.lean line 239, Solution.lean line
+      596.
+    lean: Source23.derivative_commutation_failure
+    module: Solution
+    status: proved
+    note: For f(t)=t and EN(t)=t+1, both smooth, the left derivative is one and the transformed derivative is two. This refutes
+      the displayed equation with ordinary differentiation.
+  - source: Original record and line references 8231675d:36. See Challenge.lean line 241, Solution.lean line 605.
+    lean: Source23.primitive_commutation_failure
+    module: Solution
+    status: proved
+    note: For the constant integrand one take F(x)=x. The derivative of EN(F(x)) is one, whereas EN(1)=2. No additive integration
+      constant changes that derivative.
+  - source: Original record and line references 72bccdba:23; 72bccdba:29; 9570c94a:25; 9570c94a:31. See Challenge.lean line
+      242, Solution.lean line 613.
+    lean: Source23.disjoint_probability_ranges
+    module: Solution
+    status: proved
+    note: On four equally weighted outcomes let A={0} and B={0,1,2}. The union has three outcomes and A has one. The proof
+      claims unchanged membership probability. The witness refutes that step, not the possibility of a union rule.
+  - source: Original record and line references 5e1c9833:33. See Challenge.lean line 244, Solution.lean line 620.
+    lean: Source23.transpose_step_failure
+    module: Solution
+    status: proved
+    note: The transpose only covers the second factor on the printed right side. Take the first perturbed matrix with only
+      upper-right entry one and the second equal to identity. Their two sides differ at that entry.
+  - source: Original record and line references 4bd9060f:19. See Challenge.lean line 245, Solution.lean line 626.
+    lean: Source23.invalid_probability_band
+    module: Solution
+    status: proved
+    note: A probability centered at zero with radius one gives a band containing −1. The unrestricted band is not always inside
+      the probability domain.
+  - source: Original record and line references 22f114d6:39; c6a9b5a6:33. See Challenge.lean line 247, Solution.lean line
+      635.
+    lean: Source23.qr_failure
+    module: Solution
+    status: proved
+    note: A full-rank one-entry matrix [1] is both [1][1] and [−1][−1]. Each first factor is orthonormal, each second factor
+      upper triangular. No diagonal sign convention is stated.
+  - source: Original record and line references 14a65225:29. See Challenge.lean line 249, Solution.lean line 640.
+    lean: Source23.lu_existence_failure
+    module: Solution
+    status: proved
+    note: The one-entry zero matrix has exact factors L=[1] and U=[0]. Its only leading principal minor vanishes. This refutes
+      necessity.
+  - source: Original record and line references 14a65225:33. See Challenge.lean line 250, Solution.lean line 643.
+    lean: Source23.lu_unique_failure
+    module: Solution
+    status: proved
+    note: With A=[1], L=[1] and permitted error 0.1, both U=[1] and U=[1.1] meet the band. The example distinguishes permitted
+      residuals from exact LU uniqueness.
+  - source: Original record and line references 84707e42:75. See Challenge.lean line 251, Solution.lean line 647.
+    lean: Source23.lp_failure
+    module: Solution
+    status: proved
+    note: Maximizing x under −x≤0 is feasible but every candidate can be increased by one. A bound on the right side is not
+      a bound on all feasible points.
+  - source: Original record and line references 84707e42:21. See Challenge.lean line 252, Solution.lean line 653.
+    lean: Source23.minimax_direction_failure
+    module: Solution
+    status: proved
+    note: With diagonal entries 1 and off-diagonal entries −1, the displayed row minimum of maxima equals 1 and column maximum
+      of minima equals −1. The stated direction fails even for any tolerance below 2.
+  - source: Original record and line references 84707e42:37. See Challenge.lean line 253, Solution.lean line 656.
+    lean: Source23.pure_nash_failure
+    module: Solution
+    status: proved
+    note: For the same two-by-two game every pure strategy pair admits a strict unilateral improvement. The index pairs in
+      the text do not describe probability mixtures.
+  - source: Original record and line references ec20cc12:40. See Challenge.lean line 256, Solution.lean line 665.
+    lean: Source23.scalar_closure_failure
+    module: Solution
+    status: proved
+    note: The union of the two real coordinate axes is closed under multiplication by every scalar, yet (1,0)+(0,1) lies outside
+      the union. The stated test omits additive closure.
+  - source: Original record and line references 7fd8938c:54. See Challenge.lean line 257, Solution.lean line 673.
+    lean: Source23.product_rank
+    module: Solution
+    status: proved
+    note: Each realized real matrix product has rank bounded by both ranks. The proof supplies the exact inequality for every
+      realization, without estimating a separate tolerance.
+  - source: Original record and line references 954cf0ba:52. See Challenge.lean line 259, Solution.lean line 678.
+    lean: Source23.superposition_nonunique
+    module: Solution
+    status: proved
+    note: The functions zero and x share the initial value zero. Their derivatives are zero and one, both in the same unit
+      residual band.
+  - source: Original record and line references 9e0fc218:35. See Challenge.lean line 260, Solution.lean line 685.
+    lean: Source23.elastic_lines
+    module: Solution
+    status: proved
+    note: Take x=0 and x=c with c in [−1,1]. The choices 0 and 1 give a nonempty and an empty intersection respectively. The
+      source proposes no finite range of counts for coincident lines.
+  - source: Original record and line references 9e0fc218:41. See Challenge.lean line 262, Solution.lean line 692.
+    lean: Source23.triangle_area_bounds
+    module: Solution
+    status: proved
+    note: The standard planar determinant for twice the area is bounded explicitly using the six coordinate radii. This establishes
+      bounded variation and does not assert sharp endpoints.
+  - source: Original record and line references 0f5ae09c:51; 1951d867:43. See Challenge.lean line 356, Solution.lean line
+      935.
+    lean: Archive.November.coverageStep
+    module: Solution
+    status: proved
+    note: The stated map and continuity alone do not give surjectivity. With E = ℝ the continuous constant-zero map misses
+      1. Defining E to be the image would change the premise.
+  - source: Original record and line references 0f5ae09c:73; 1951d867:65. See Challenge.lean line 358, Solution.lean line
+      945.
+    lean: Archive.November.compatibilityStep
+    module: Solution
+    status: proved
+    note: The equality requires EN(x)⊕EN(y)=EN(x⊕′y). This compatibility is used before it is established. With EN the identity,
+      + on the reals and subtraction on the output, the equality fails. This diagnostic tests the missing step only.
+  - source: Original record and line references 0f5ae09c:73; 1951d867:63. See Challenge.lean line 361, Solution.lean line
+      955.
+    lean: Archive.November.lastCalculation
+    module: Solution
+    status: proved
+    note: The calculation is valid conditional on having representatives, the compatibility equality and an associative real
+      operation. These requirements are explicit in Lean. The original proof still has a gap.
+  - source: Original record and line references 4f8fa82a:49. See Challenge.lean line 365, Solution.lean line 968.
+    lean: Archive.November.affineLine
+    module: Solution
+    status: proved
+    note: For nonzero real z, Re(1/2+bz)=1/2 exactly when Re(b)=0. The manuscript says clustering, which allows approximate
+      locations. This check does not disprove clustering.
+  - source: Original record and line references 366377fb:20. See Challenge.lean line 66, Solution.lean line 72.
+    lean: Archive.Pair.addition_commutes
+    module: Solution
+    status: proved
+    note: The proposed pair sum commutes as an equality of ordered pairs.
+  - source: Original record and line references 366377fb:22. See Challenge.lean line 67, Solution.lean line 75.
+    lean: Archive.Pair.multiplication_commutes
+    module: Solution
+    status: proved
+    note: The proposed pair product commutes as an equality of ordered pairs.
+  - source: Original record and line references 366377fb:9. See Challenge.lean line 68, Solution.lean line 78.
+    lean: Archive.Pair.addition_domain
+    module: Solution
+    status: proved
+    note: Among legal operands the sum is legal exactly when the two elasticities sum to at most one.
+  - source: Original record and line references 366377fb:9. See Challenge.lean line 69, Solution.lean line 82.
+    lean: Archive.Pair.addition_not_closed
+    module: Solution
+    status: proved
+    note: Addition fails closure on the specified domain. Two elasticities equal to one suffice.
+  - source: Original record and line references 366377fb:13. See Challenge.lean line 70, Solution.lean line 87.
+    lean: Archive.Pair.multiplication_closed
+    module: Solution
+    status: proved
+    note: A product of legal inputs remains legal.
+  - source: Original record and line references 366377fb:28. See Challenge.lean line 77, Solution.lean line 99.
+    lean: Archive.Pair.addition_associativity_refuted
+    module: Solution
+    status: proved
+    note: Regrouping can change the sum even when both groupings are legal throughout.
+  - source: Original record and line references 366377fb:28. See Challenge.lean line 78, Solution.lean line 104.
+    lean: Archive.Pair.multiplication_associativity_refuted
+    module: Solution
+    status: proved
+    note: Regrouping can change the product even when both groupings are legal throughout.
+  - source: Original record and line references 366377fb:8. See Challenge.lean line 80, Solution.lean line 110.
+    lean: Archive.Pair.both_groupings
+    module: Solution
+    status: proved
+    note: One triple gives four exact outcomes witnessing the failures of the two laws.
+  - source: Original record and line references 08fc5691:14; 167af624:14; 167af624:15; 2d250fe8:41; 68758538:23; 6b20a243:11;
+      89eafcac:17; 89eafcac:21; b410a72c:8; b410a72c:9; f6bbbcaf:11. See Challenge.lean line 120, Solution.lean line 162.
+    lean: Elastic.RealRanges.real_interval_ranges
+    module: Solution
+    status: proved
+    note: With ordered inputs the sum and four-corner product remain ordered. Both intervals coincide with their full sets
+      of attained values.
+  - source: Original record and line references 167af624:24; 167af624:25; 167af624:43; 167af624:44; 2d250fe8:42. See Challenge.lean
+      line 125, Solution.lean line 192.
+    lean: Elastic.RealRanges.real_interval_laws
+    module: Solution
+    status: proved
+    note: Sum and four-corner product commute and associate on ordered closed real intervals.
+  - source: Original record and line references 08fc5691:27. See Challenge.lean line 129, Solution.lean line 211.
+    lean: Elastic.RealRanges.probability_product
+    module: Solution
+    status: proved
+    note: For intervals in the unit interval the matching endpoints give the exact numerical product range. No probability
+      model is assumed.
+  - source: Original record and line references 08fc5691:32. See Challenge.lean line 135, Solution.lean line 234.
+    lean: Archive.ODE.solution_iff
+    module: Solution
+    status: proved
+    note: The unique real solution of the scalar constant-coefficient equation with a fixed initial value is the corresponding
+      exponential trajectory.
+  - source: Original record and line references 08fc5691:35. See Challenge.lean line 137, Solution.lean line 261.
+    lean: Archive.ODE.endpoint_bounds
+    module: Solution
+    status: proved
+    note: The two extremal coefficients bound each trajectory at every time, with explicit minimum and maximum to account
+      for signs.
+  - source: Original record and line references 08fc5691:35. See Challenge.lean line 140, Solution.lean line 281.
+    lean: Archive.ODE.attainable_iff
+    module: Solution
+    status: proved
+    note: A real value is attained at the specified time by a constant coefficient in the interval exactly when it lies between
+      the two endpoint solutions.
+  - source: Original record and line references 25965c2c, lines 16–21. Auxiliary result for a check of those excerpts. See
+      Challenge.lean line 161, Solution.lean line 323.
+    lean: Archive.Continuum.nonzero_first_order
+    module: Solution
+    status: proved
+    note: A first order residual cannot be quadratically small on the positive side of zero.
+  - source: Original record and line references 25965c2c, lines 9 and 16–21. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 163, Solution.lean line 337.
+    lean: Archive.Continuum.balanced
+    module: Solution
+    status: proved
+    note: The exponential density and linear spatial flux solve the balance equality.
+  - source: Original record and line references 25965c2c:17. See Challenge.lean line 166, Solution.lean line 347.
+    lean: Archive.Continuum.definition_and_conservation_insufficient
+    module: Solution
+    status: proved
+    note: For the diagnostic take one spatial variable and T→0⁺ at a fixed point. N=exp(t), J=−x exp(t), F=0 satisfy conservation.
+      At t=0 the residual is −T and is not O(T²). This leaves the unspecified master equation unresolved.
+  - source: Original record and line references 25965c2c:17. See Challenge.lean line 172, Solution.lean line 362.
+    lean: Archive.Continuum.compatible_profile
+    module: Solution
+    status: proved
+    note: For contrast the same flow with F=T(N²/2−N) has zero residual. Both profiles are tests of missing information. Neither
+      is an archived choice.
+  - source: Original record and line references aaa2771e:11; aaa2771e:24; aaa299a6:151. See Challenge.lean line 467, Solution.lean
+      line 1298.
+    lean: Archive.Cost.rounded_seconds
+    module: Solution
+    status: proved
+    note: If the time and ratio are rounded to hundredths and factor means basic time divided by elastic time, the inferred
+      duration lies between 0.999999 and 1.000001 seconds. Rounded hours can show 0.00. This does not validate elapsed measurements.
+  - source: Original record and line references aaa2bef7:34. See Challenge.lean line 476, Solution.lean line 1314.
+    lean: Archive.Cost.positive_phase
+    module: Solution
+    status: proved
+    note: For the printed defaults and zero-based epochs 0 through 49, the multiplier is 1 at 0 and strictly above 1 thereafter,
+      at most 1.1. This is a scalar calculation. It gives no performance measurement.
+  - source: Original record and line references 8d196a82:8; 9d2a4a2c:8; a26e9392:8. See Challenge.lean line 478, Solution.lean
+      line 1342.
+    lean: Archive.Cost.afterLarger
+    module: Solution
+    status: proved
+    note: Write b=d_G(f,g) and a=d_G(Tf,Tg). For b>0 and 0<ε<1 the printed b≤(1−ε)a forces a>b. This contradicts a contraction
+      reading in that range. The text gives no ε range. The direction has been preserved.
+  - source: Original record and line references 8d196a82:8; 9d2a4a2c:8; a26e9392:8. See Challenge.lean line 480, Solution.lean
+      line 1348.
+    lean: Archive.Cost.flatImpossible
+    module: Solution
+    status: proved
+    note: With ε≥1, nonnegative output gap and positive input gap, the displayed inequality is impossible.
+  - source: Original record and line references b4e16fc5:17. See Challenge.lean line 483, Solution.lean line 1356.
+    lean: Archive.Cost.band
+    module: Solution
+    status: proved
+    note: Use ε=0.1 and ω=0.5 from line 43. Interpreting log and sin over the reals bounds every sample between 0.9·2ⁿ and
+      1.1·2ⁿ.
+  - source: Original record and line references b4e16fc5:38. See Challenge.lean line 484, Solution.lean line 1364.
+    lean: Archive.Cost.firstPrintedIndex
+    module: Solution
+    status: proved
+    note: The original test is false at 1 and 2 and true at 3. Even the unmodified base passes there because 8<9. The branch
+      condition alone cannot distinguish a growth-class change.
+  - source: Original record and line references b4e16fc5:39. See Challenge.lean line 485, Solution.lean line 1379.
+    lean: Archive.Cost.aboveFromFive
+    module: Solution
+    status: proved
+    note: Every integer n≥5 has runtime above n². This follows from the lower bound by induction. The early break hides those
+      values.
+  - source: Original record and line references 31cd4960:24. See Challenge.lean line 487, Solution.lean line 1389.
+    lean: Archive.Cost.cubeAtTwo
+    module: Solution
+    status: proved
+    note: This different program uses n³. At index 2 the displayed modulated value and the unmodified 4 are below 8.
+  - source: Original record and line references a7cd482e:25. See Challenge.lean line 489, Solution.lean line 1395.
+    lean: Archive.Cost.logdetPrinted
+    module: Solution
+    status: proved
+    note: The printed numbers differ by 0.0000000837. This rounds to 8.4×10⁻⁸. The matrices and execution behind those numbers
+      have not been independently reproduced.
+  - source: Original record and line references 081ffff3:22; 1d7190e6:19; 2b775acb:19; 4b4c2378:19; e32c34bd:19. See Challenge.lean
+      line 493, Solution.lean line 1402.
+    lean: Archive.Cost.fiveNotSampled
+    module: Solution
+    status: proved
+    note: With both endpoints, zᵢ = 10i/999 for integer i in exact real arithmetic. A difference of five requires 2(j−i)=999.
+      This cannot hold. No test of rounded pixels or polyline crossings is implied.
+  - source: Original record and line references e32c34bd:19. See Challenge.lean line 494, Solution.lean line 1409.
+    lean: Archive.Cost.liftDifference
+    module: Solution
+    status: proved
+    note: Only under continuous linear interpolation of two full turns is one turn half the parameter span. That gives five
+      for the 0 to 10 lift and one for the 0 to 2 lift. No interpolated crossing is attributed to sampled vertices.
+  - source: Original record and line references 46dbd032:26; 5793bdbe:26. See Challenge.lean line 496, Solution.lean line
+      1415.
+    lean: Archive.Cost.modulation
+    module: Solution
+    status: proved
+    note: For T>0, the exact formula lies between T(1−|ε|) and T(1+|ε|) for every real frequency. This check evaluates the
+      relative size of the displayed formula only.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 507, Solution.lean line 1437.
+    lean: Elastic.EarlyView.septemberScale
+    module: Solution
+    status: proved
+    note: The unclamped positive branch has an exact multiplicative scaling period.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 511, Solution.lean line 1446.
+    lean: Elastic.EarlyView.septemberBand
+    module: Solution
+    status: proved
+    note: The unclamped positive branch stays within its specified relative band.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 514, Solution.lean line 1454.
+    lean: Elastic.EarlyView.septemberDerivative
+    module: Solution
+    status: proved
+    note: An explicit positive lower bound applies to the derivative of the unclamped function.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 517, Solution.lean line 1467.
+    lean: Elastic.EarlyView.septemberOrder
+    module: Solution
+    status: proved
+    note: The unclamped function strictly preserves order on the positive half-line.
+  - source: Original record and line references 69f165ab:157. See Challenge.lean line 519, Solution.lean line 1480.
+    lean: Elastic.EarlyView.septemberClamp
+    module: Solution
+    status: proved
+    note: With the call-site constants on line 175, log(max(T,1)) is zero for T≤1, so the output is T. The clamp is retained.
+  - source: Original record and line references 69f165ab:157. See Challenge.lean line 522, Solution.lean line 1488.
+    lean: Elastic.EarlyView.septemberClampedScale
+    module: Solution
+    status: proved
+    note: For T≥1, multiplying the input by exp(5π/2) adds 2π to the phase and multiplies the output by that same scale. The
+      test preserves the clamp and its domain.
+  - source: Original record and line references 69f165ab:157. See Challenge.lean line 526, Solution.lean line 1498.
+    lean: Elastic.EarlyView.septemberClampedOrder
+    module: Solution
+    status: proved
+    note: For these call-site constants, all positive real inputs retain their strict ordering. This is an analytical check
+      of the formula. The recorded execution reset is a separate issue.
+  - source: Original record and line references e627211b, lines 40 and 93. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 759, Solution.lean line 2065.
+    lean: Archive.ElasticZeta.entireTest
+    module: Solution
+    status: proved
+    note: The witness polynomial is complex differentiable everywhere.
+  - source: Original record and line references e627211b, lines 40 and 93. Auxiliary result for a check of those excerpts.
+      See Challenge.lean line 760, Solution.lean line 2069.
+    lean: Archive.ElasticZeta.lineValue
+    module: Solution
+    status: proved
+    note: The value of the witness polynomial on the specified line has a real closed form.
+  - source: Original record and line references e627211b:93. See Challenge.lean line 761, Solution.lean line 2075.
+    lean: Archive.ElasticZeta.linePositive
+    module: Solution
+    status: proved
+    note: For φ(s)=1−144(s−1/2)² the value at 1/2+it is 1+144t², strictly positive and real for every real t. This is a witness
+      for testing the quantified claim.
+  - source: Original record and line references e627211b:97. See Challenge.lean line 762, Solution.lean line 2084.
+    lean: Archive.ElasticZeta.positiveDoesNotMeanOne
+    module: Solution
+    status: proved
+    note: Positivity on the line does not imply equality to one. At 1/2+i the same admissible polynomial equals 145. The statement
+      at line 97 is an additional assumption. Its use as a consequence of line 93 fails.
+  - source: Original record and line references e627211b:93. See Challenge.lean line 763, Solution.lean line 2090.
+    lean: Archive.ElasticZeta.stripZero
+    module: Solution
+    status: proved
+    note: For the continued composite with the same entire φ, s=1/4 gives sφ(s)=−2 and ζ(−2)=0. This refutes the claim about
+      all zeros under line 93 alone. It uses a classical trivial zero. A separate rule excluding such preimages or imposing
+      the earlier informal stability condition is not tested.
+  - source: Original record and line references e627211b:79. See Challenge.lean line 765, Solution.lean line 2100.
+    lean: Archive.ElasticZeta.exponentSplit
+    module: Solution
+    status: proved
+    note: The expression replaces (σ+it)φ(σ+it) by σφ(σ)+itφ(it). Evaluate the polynomial test function at σ=1/2, t=1. The
+      real parts differ.
+  - source: Original record and line references e627211b:57. See Challenge.lean line 766, Solution.lean line 2107.
+    lean: Archive.ElasticZeta.noPoleAtOneForTwo
+    module: Solution
+    status: proved
+    note: Holomorphic φ alone allows the constant 2. Then the continued composite ζ(2s) is differentiable at 1. Hence a simple
+      pole at 1 is not guaranteed by the stated function class.
+  - source: Original record and line references 2e29b26b:103; 6f8efd60:103; afb711e6:103. See Challenge.lean line 609, Solution.lean
+      line 1678.
+    lean: Elastic.Source25.sequence_limit
+    module: Solution
+    status: proved
+    note: Every increasing bijection of the real line is an order isomorphism and hence continuous. This proves the displayed
+      sequence claim whenever the input sequence converges. The line breaks are those of the archived text extraction.
+  - source: Original record and line references 2e29b26b:121; 6f8efd60:121; afb711e6:121. See Challenge.lean line 611, Solution.lean
+      line 1684.
+    lean: Elastic.Source25.order_preserved
+    module: Solution
+    status: proved
+    note: The order comparisons between two real arguments and between their EN images coincide. This does not assert that
+      a strict inequality between two sequences stays strict at their limits.
+  - source: Original record and line references 2e29b26b, section 1. Auxiliary result for a check of those excerpts. See Challenge.lean
+      line 613, Solution.lean line 1689.
+    lean: Elastic.Source25.shift_allowed
+    module: Solution
+    status: proved
+    note: Translation by one satisfies the stated axioms.
+  - source: Original record and line references 2e29b26b:73; 2e29b26b:78; 2e29b26b:80; 6f8efd60:73; 6f8efd60:78; 6f8efd60:80;
+      afb711e6:73; afb711e6:78; afb711e6:80. See Challenge.lean line 615, Solution.lean line 1699.
+    lean: Elastic.Source25.arithmetic_failure
+    module: Solution
+    status: proved
+    note: With EN(x) = x + 1, at (1,1) the left side is 2 and the right side 1. The stated restriction also permits y = −1,
+      where EN(y) vanishes. The line breaks are those of the archived text extraction.
+  - source: Original record and line references 2e29b26b:173; 6f8efd60:173; afb711e6:173. See Challenge.lean line 618, Solution.lean
+      line 1709.
+    lean: Elastic.Source25.derivative_failure
+    module: Solution
+    status: proved
+    note: Take f identically zero and EN(x) = x + 1. The derivative of the composition is zero, whereas EN of the derivative
+      is one. Both derivatives exist everywhere. The line breaks are those of the archived text extraction.
+  - source: Original record and line references 2e29b26b:175; 6f8efd60:175; afb711e6:175. See Challenge.lean line 621, Solution.lean
+      line 1724.
+    lean: Elastic.Source25.antiderivative_failure
+    module: Solution
+    status: proved
+    note: Zero is an antiderivative of zero. The admissible translation sends both to one, but the derivative of one is zero.
+      Even a change of integration constant cannot change that derivative. The line breaks are those of the archived text
+      extraction.
+  - source: Original record and line references 29417e2e:10. See Challenge.lean line 624, Solution.lean line 1736.
+    lean: Elastic.Source25.oct6_first_range
+    module: Solution
+    status: proved
+    note: The exact exclusive stop determines which multiples of three are selected. The two versions use different endpoints.
+  - source: Original record and line references 8e30b111:11. See Challenge.lean line 626, Solution.lean line 1740.
+    lean: Elastic.Source25.oct6_second_range
+    module: Solution
+    status: proved
+    note: The exact exclusive stop determines which multiples of three are selected. The two versions use different endpoints.
+  - source: Original record and line references ba639b32:4. See Challenge.lean line 631, Solution.lean line 1747.
+    lean: Elastic.Source25.centered_digits
+    module: Solution
+    status: proved
+    note: Both coordinate rules send digits to intervals centered at zero. The result concerns the allowed ranges, not the
+      sample mean.
+  - source: Original record and line references 29417e2e:6. See Challenge.lean line 634, Solution.lean line 1761.
+    lean: Elastic.Source25.range_counts
+    module: Solution
+    status: proved
+    note: The decimal precision includes the leading integer digit. A replay with mpmath 1.3.0 yielded 9,999 fractional characters
+      and 3,332 selected triples. Lean checks the counts conditional on string lengths.
+  - source: Original record and line references aad4cc9e:27. See Challenge.lean line 648, Solution.lean line 1780.
+    lean: Elastic.Source25.alpha_channel
+    module: Solution
+    status: proved
+    note: With the recorded depth range from zero to two the specified alpha value equals normalized sample position. This
+      is a property of the input colors.
+  - source: Original record and line references 5c2be70f:56. See Challenge.lean line 650, Solution.lean line 1788.
+    lean: Elastic.Source25.frame_schedule
+    module: Solution
+    status: proved
+    note: The same data series returns every fifth frame with the azimuth advanced by twenty degrees.
+  - source: Original record and line references f21dc0b0:51. See Challenge.lean line 664, Solution.lean line 1807.
+    lean: Elastic.Source25.ode_alternatives
+    module: Solution
+    status: proved
+    note: The two alternatives are inequivalent under the three EN axioms. The zero trajectory and zero forcing satisfy the
+      first formulation with EN(x) = x + 1 and fail the second.
+  - source: Original record and line references a0e7d11a:10. See Challenge.lean line 667, Solution.lean line 1821.
+    lean: Elastic.Source25.matrix_claim_fails
+    module: Solution
+    status: proved
+    note: The displayed formulas give 2 × 512 × 102 versus 512². Their ratio exceeds one fifth, contradicting the claimed
+      80 percent reduction.
+  - source: Original record and line references a0e7d11a:10. See Challenge.lean line 669, Solution.lean line 1826.
+    lean: Elastic.Source25.printed_time_order
+    module: Solution
+    status: proved
+    note: The printed second time exceeds the first. Lean checks the comparison in hundredths of a millisecond. It does not
+      certify the timings.
+  - source: Original record and line references 69f165ab:170. See Challenge.lean line 679, Solution.lean line 1839.
+    lean: Elastic.Source25.sample_count
+    module: Solution
+    status: proved
+    note: The half-open integer range contains 590 inputs.
+  - source: Original record and line references 2fc451de:21. See Challenge.lean line 681, Solution.lean line 1842.
+    lean: Elastic.Source25.fibonacci_last_digit
+    module: Solution
+    status: proved
+    note: The recurrence modulo ten repeats its initial pair at step 60. Induction gives the terminal-digit equality for all
+      indices.
+  - source: Original record and line references a06bee8c:1. See Challenge.lean line 683, Solution.lean line 1857.
+    lean: Elastic.Source25.compass_step
+    module: Solution
+    status: proved
+    note: The squared cosine and sine components sum to one for every digit.
+  - source: Original record and line references 5d461154:20. See Challenge.lean line 687, Solution.lean line 1864.
+    lean: Elastic.Source25.turning_step
+    module: Solution
+    status: proved
+    note: Each cumulative heading gives a unit increment. This retains the addition to the previous angle.
+  - source: Original record and line references f1e80ae7:16. See Challenge.lean line 691, Solution.lean line 1871.
+    lean: Elastic.Source25.rotation_step
+    module: Solution
+    status: proved
+    note: The recorded rotation matrix preserves the squared length of the input direction in exact arithmetic.
+  - source: Original record and line references 89dd6bea:14; 98ea689e:9; eae745f6:15; fdc3e149:13. See Challenge.lean line
+      694, Solution.lean line 1880.
+    lean: Elastic.Source25.subscript_failure
+    module: Solution
+    status: proved
+    note: The array begins at the first fractional digit. Zero-based index 3 points to the fourth digit, although 3 is prime
+      and 4 is composite. This contradicts a one-based prime-position interpretation.
+  - source: Original record and line references ec3c96ad:2. See Challenge.lean line 696, Solution.lean line 1885.
+    lean: Elastic.Source25.highlight_indices
+    module: Solution
+    status: proved
+    note: With the leading 3 retained, fractional digit 762 has array index 762. The highlighted block ends at 766. Lean checks
+      the index mismatch. A separate mpmath 1.3.0 replay gives 499999 at the marked indices and 999999 one place later.
+  - source: Original record and line references ed64247a:26. See Challenge.lean line 697, Solution.lean line 1888.
+    lean: Elastic.Source25.shell_size
+    module: Solution
+    status: proved
+    note: Ten thousand samples split into 100 blocks of 100 with zero remainder.
+  - source: Original record and line references 7610004f:20. See Challenge.lean line 699, Solution.lean line 1892.
+    lean: Elastic.Source25.digit_scale
+    module: Solution
+    status: proved
+    note: The two extreme digits are mapped to zero and one before palette application.
+  - source: Original record and line references 2c0692b8:123. See Challenge.lean line 709, Solution.lean line 1906.
+    lean: Archive.Further.diagonalLimit
+    module: Solution
+    status: proved
+    note: A single NE–SW diagonal of the specified 14×14 grid has at most 14 distinct cells. Lean rules out 25 by projecting
+      to rows.
+  - source: Original record and line references 2c0692b8:125. See Challenge.lean line 711, Solution.lean line 1924.
+    lean: Archive.Further.binomialMass
+    module: Solution
+    status: proved
+    note: At n=25 and p=7/25 the mass of exactly 11 exceeds 23/100000. The entire upper tail is at least this mass. Lean checks
+      the exact integer comparison.
+  - source: Original record and line references 2c0692b8:138. See Challenge.lean line 713, Solution.lean line 1931.
+    lean: Archive.Further.noPeriodicBooths
+    module: Solution
+    status: proved
+    note: Every positive iterate increases the booth number by its iteration count, so no periodic points contribute.
+  - source: Original record and line references 2c0692b8:147. See Challenge.lean line 716, Solution.lean line 1945.
+    lean: Archive.Further.successorZeta
+    module: Solution
+    status: proved
+    note: The stated successor has empty fixed-point sets. The defining exponential is identically one, excluding the asserted
+      pole. The Lean theorem checks the defining series with successor indexing. A periodic boundary condition would constitute
+      a different map.
+  - source: Original record and line references 395a98dc:26. See Challenge.lean line 719, Solution.lean line 1958.
+    lean: Archive.Further.shellOutside
+    module: Solution
+    status: proved
+    note: For a bounded window on the stipulated fixed finite graph, Lean proves zero beyond all occupied shells. A Li(r²)
+      main term needs a different limiting setup. The check does not assert that the spectral assumptions hold.
+  - source: Original record and line references cb5dd88b:12. See Challenge.lean line 722, Solution.lean line 1967.
+    lean: Archive.Further.mayEndpoints
+    module: Solution
+    status: proved
+    note: Exact real evaluation of the five modes at 0 and 40π gives the same point (1,0). This checks the formula independently
+      of rounding.
+  - source: Original record and line references aad4cc9e:16. See Challenge.lean line 728, Solution.lean line 1988.
+    lean: Archive.Further.depthRadius
+    module: Solution
+    status: proved
+    note: The generated coordinates satisfy x²+y²=z throughout the specified nonnegative depth range. Digit assignment affects
+      color, and rotation affects the camera.
+  - source: Original record and line references 22b0c94f:79. See Challenge.lean line 730, Solution.lean line 1994.
+    lean: Archive.Further.exponentMismatch
+    module: Solution
+    status: proved
+    note: With φ(s)=s and σ=t=1, the product is 2i and the split expression is zero. The exponent identity fails.
+  - source: Original record and line references 22b0c94f:57. See Challenge.lean line 732, Solution.lean line 2002.
+    lean: Archive.Further.regularAtOne
+    module: Solution
+    status: proved
+    note: The entire constant φ=2 gives ζ(2s), differentiable at one. This contradicts a simple pole there.
+  - source: Original record and line references 22b0c94f:97. See Challenge.lean line 734, Solution.lean line 2008.
+    lean: Archive.Further.positivityNotIdentity
+    module: Solution
+    status: proved
+    note: The proof replaces positivity by equality to one. The positive constant two refutes that implication.
+  - source: Original record and line references 22b0c94f:93. See Challenge.lean line 736, Solution.lean line 2012.
+    lean: Archive.Further.offLineZero
+    module: Solution
+    status: proved
+    note: The entire polynomial 1−(176/3)(s−1/2)² is positive on the line. At s=3/4 its modulated argument is −2, a classical
+      trivial zero. This concerns the modified function only.
+  - source: Original record and line references b3f9cc74:6. See Challenge.lean line 740, Solution.lean line 2031.
+    lean: Archive.Further.gapTest
+    module: Solution
+    status: proved
+    note: No law relates the Gaussian-shaped function to random angular increments. The diagnostic checks mean 2, variance
+      16 and a violating tail at 15 for equal weights on sixteen unit gaps and one gap of 18. This tests sufficiency of the
+      moment data alone.
+  - source: Original record and line references 77424a49:88; 8dab27af:50; a8cc0c6f:40; aaa2b974:21. See Challenge.lean line
+      426, Solution.lean line 1186.
+    lean: Archive.Spiral.continuousLabels
+    module: Solution
+    status: proved
+    note: The image of a continuous interval path is connected. Any continuous map from this trace to integer pairs with their
+      usual topology takes just one value. A discrete sample and the full trace are different domains.
+  - source: Original record and line references aaa261ad:8; dac2f521:11. See Challenge.lean line 430, Solution.lean line 1196.
+    lean: Archive.Spiral.finiteEncodingImpossible
+    module: Solution
+    status: proved
+    note: At any fixed ceiling a finite bit string has finitely many possible values. The allowed positive horizontal scale
+      already produces infinitely many distinct first points in the one-mode family. Quantization needs a stated error tolerance
+      and cannot preserve every exact coordinate.
+  - source: Original record and line references 10a10402:46; 4fb9bdb7:50. See Challenge.lean line 433, Solution.lean line
+      1213.
+    lean: Archive.Spiral.equalRuntimes
+    module: Solution
+    status: proved
+    note: The expression inside the minimum is zero whenever runtimes agree, which is checked here. The source does not define
+      a minimization set or require runtime observations to distinguish distinct spiral points.
+  - source: Original record and line references 77f2bd8e:35. See Challenge.lean line 435, Solution.lean line 1218.
+    lean: Archive.Spiral.pitch
+    module: Solution
+    status: proved
+    note: With z=cθ an increment of 2π in θ adds exactly 2πc to height. The stated c is height change per radian.
+  - source: Original record and line references a91995fa:8. See Challenge.lean line 450, Solution.lean line 1238.
+    lean: Archive.LogScale.curvatureFailure
+    module: Solution
+    status: proved
+    note: For α=β=ω=1 and ε=0, T(n)=n is continuous and strictly increasing. In the coordinate u=log n the second derivative
+      of exp(u) at log 2 equals 2. The given right side there equals −1/2.
+  - source: Original record and line references a91995fa:15. See Challenge.lean line 453, Solution.lean line 1248.
+    lean: Archive.LogScale.amplitudeAtZero
+    module: Solution
+    status: proved
+    note: A check of the inner derivative at the requested zero-amplitude limit gives 3/2. Differentiating sin(εt) introduces
+      the factor t. This is an intermediate computation, distinct from the asserted equality.
+  - source: Original record and line references a91995fa:15. See Challenge.lean line 455, Solution.lean line 1279.
+    lean: Archive.LogScale.susceptibilityFailure
+    module: Solution
+    status: proved
+    note: Take α=β=ω=1, n=2, ε=0. The left side is 3/2 by differentiation under the integral. The printed expression gives
+      1, since it integrates cos(0) without the missing t factor.
+  - source: Original record and line references 1c13980d:18. See Challenge.lean line 376, Solution.lean line 984.
+    lean: Archive.Spiral.radialDifference
+    module: Solution
+    status: proved
+    note: The stated displacement follows by subtracting the unmodulated radius from the modulated one.
+  - source: Original record and line references 86adc534:9. See Challenge.lean line 378, Solution.lean line 988.
+    lean: Archive.Spiral.fixedAngularGap
+    module: Solution
+    status: proved
+    note: Treating the written angular inputs as fixed makes the derivative of their difference zero. If the angles depend
+      on δ, the text must give that dependence to settle the sign. This check covers only the fixed-input reading.
+  - source: Original record and line references 86adc534:21. See Challenge.lean line 380, Solution.lean line 993.
+    lean: Archive.Spiral.radialIntegral
+    module: Solution
+    status: proved
+    note: Expanding the integrand separates the exact integral into the constant term and δ times a fixed integral. This checks
+      the written integrand for every real choice of endpoints and parameters.
+  - source: Original record and line references 86adc534:26; d1e8c055:11. See Challenge.lean line 383, Solution.lean line
+      1009.
+    lean: Archive.Spiral.amplitudeDerivative
+    module: Solution
+    status: proved
+    note: With integration limits held fixed, the derivative is exactly the integral of the sine term times the baseline.
+      This assertion is independent of the following sign claim.
+  - source: Original record and line references 86adc534:48; 98af4502:11. See Challenge.lean line 386, Solution.lean line
+      1018.
+    lean: Archive.Spiral.triangleStep
+    module: Solution
+    status: proved
+    note: The upper bound by the integral of |a|+|bθ| follows on ordered angular intervals. This test covers that inequality
+      only.
+  - source: Original record and line references 86adc534:28; 86adc534:61; 98af4502:24. See Challenge.lean line 388, Solution.lean
+      line 1029.
+    lean: Archive.Spiral.positiveResponse
+    module: Solution
+    status: proved
+    note: An upper bound on a magnitude cannot ensure decrease. With a=b=k=1 and angles 0 and π, increasing δ instead increases
+      the displayed integral. The interval tests the unrestricted integral sign argument. No prime-to-angle map identifying
+      these particular endpoints is asserted.
+  - source: Original record and line references 86adc534:49; 98af4502:12. See Challenge.lean line 390, Solution.lean line
+      1042.
+    lean: Archive.Spiral.incorrectAntiderivative
+    module: Solution
+    status: proved
+    note: Take a=1, b=0, k=1 and endpoints zero and one half. The integral is one half and the proposed evaluation is one
+      quarter.
+  - source: Original record and line references 86adc534:58; 98af4502:21. See Challenge.lean line 392, Solution.lean line
+      1049.
+    lean: Archive.Spiral.failedIncrementBound
+    module: Solution
+    status: proved
+    note: At a=1, b=0, k=4π and angles 0 and 1/4, each positive step multiplies 1/(2π), exceeding the stated 1/16 times the
+      step. The failure persists at arbitrarily small positive steps.
+  - source: Original record and line references 86adc534:20; b9ff6eb1:47. See Challenge.lean line 395, Solution.lean line
+      1075.
+    lean: Archive.Spiral.radialIsNotArc
+    module: Solution
+    status: proved
+    note: At a=b=1, δ=0 and endpoints zero and one, the polar speed integrates to strictly more than the radial integral.
+      The polar speed has the extra squared radial derivative.
+  - source: Original record and line references 1c13980d:11. See Challenge.lean line 397, Solution.lean line 1088.
+    lean: Archive.Spiral.inverseFailure
+    module: Solution
+    status: proved
+    note: The sentence following the equation defines the input as the standard Archimedean radius. At θ=π/4, a=1, b=0.1,
+      ε=0.1 sin(2θ), the formula fails, with both denominators nonzero. Substituting the deformed radius would change the
+      source.
+  - source: Original record and line references 6be76f4f:5; 8413d41d:10. See Challenge.lean line 399, Solution.lean line 1097.
+    lean: Archive.Spiral.helixEnd
+    module: Solution
+    status: proved
+    note: The interpolation reaches 2.5 before multiplication by exp(0.2θ). At the final angle 40π the radius is strictly
+      larger than 2.5.
+  - source: Original record and line references d20b3c2e:23. See Challenge.lean line 401, Solution.lean line 1104.
+    lean: Archive.Spiral.vanishingRadius
+    module: Solution
+    status: proved
+    note: The stated nonzero amplitude condition leaves possible zeros of the radius. At δ=k=a=b=1 and θ=3π/2 the multiplicative
+      radius vanishes.
+  - source: Original record and line references aaa2b3ce:6; cb4a896c:9. See Challenge.lean line 403, Solution.lean line 1112.
+    lean: Archive.Spiral.varianceCollision
+    module: Solution
+    status: proved
+    note: The one-mode expression gives exactly the same number at amplitude-frequency pairs (1/2,1) and (1/4,2). Thus the
+      statistic cannot recover both parameters.
+  - source: Original record and line references 77424a49:88; aaa2b974:21; dc390d74:26. See Challenge.lean line 405, Solution.lean
+      line 1121.
+    lean: Archive.Spiral.repeatedSample
+    module: Solution
+    status: proved
+    note: Resolution one and two windings are allowed. With unit scales and one mode of amplitude 1/2 and frequency one, the
+      first and second sample coincide. One coordinate cannot carry the two distinct successive twin labels. The source alternates
+      between pair and prime-index notation.
+  - source: Original record and line references dc390d74:11. See Challenge.lean line 409, Solution.lean line 1134.
+    lean: Archive.Spiral.seriesDiverges
+    module: Solution
+    status: proved
+    note: Positive scale and distinct modes do not guarantee a defined map. At one winding and θ=π/2, take δₙ=1 and kₙ=4n+1.
+      The series terms are all one.
+  - source: Original record and line references a05d51a2:20. See Challenge.lean line 411, Solution.lean line 1148.
+    lean: Archive.Spiral.invalidLambdaValue
+    module: Solution
+    status: proved
+    note: At λ=2 and x=0 the right side is −1. It cannot itself be a probability distribution on nonnegative gaps. The approximation
+      gives no allowed error or fitted parameter domain.
+  - source: Original record and line references b9ff6eb1:37. See Challenge.lean line 413, Solution.lean line 1153.
+    lean: Archive.Spiral.negativeLengthMass
+    module: Solution
+    status: proved
+    note: Arc lengths are nonnegative. The written normal density at μ=σ=1 gives strictly positive mass on [−1,0]. The text
+      specifies no truncation or approximation.
+  - source: Original record and line references e32c34bd:10; e48a8d0d:8. See Challenge.lean line 415, Solution.lean line 1166.
+    lean: Archive.Spiral.sampledTurnImpossible
+    module: Solution
+    status: proved
+    note: A check of the literal endpoint-inclusive grid gives 2i/999 turns. The one-turn offset of the later continuous crossings
+      cannot occur between two of these sample indices. This does not test intersections of drawn line segments.
+  - source: Original record and line references 0fa8c86b:53; 71fcb210:50; be6e68eb:53. See Challenge.lean line 547, Solution.lean
+      line 1541.
+    lean: Elastic.YangMills.gap_order
+    module: Solution
+    status: proved
+    note: Only the implication from the preceding strict ordering is checked. Positivity of the difference is exactly that
+      ordering. The argument already presumes the existence of a first excited energy above the vacuum.
+  - source: Original record and line references 0fa8c86b:127; be6e68eb:127. See Challenge.lean line 549, Solution.lean line
+      1545.
+    lean: Elastic.YangMills.june_example
+    module: Solution
+    status: proved
+    note: The subtraction of the two printed decimals is correct. They are marked approximate in the preceding line.
+  - source: Original record and line references 3ac1f976:239; 3b38bcc3:274; 40f09cd5:274; 80a0ab15:274; a71fe150:92; aaa2d938:94;
+      bbfd29b1:89; d35abf7f:274; filejuly:238. See Challenge.lean line 552, Solution.lean line 1551.
+    lean: Elastic.YangMills.gershgorin
+    module: Solution
+    status: proved
+    note: Lean starts from the displayed finite complex eigenvector equation with a nonzero vector. A coordinate of maximum
+      modulus provides one containing disc. No pairing of ordered eigenvalues with particular discs follows.
+  - source: Original record and line references 3ac1f976:273; 3b38bcc3:308; 40f09cd5:308; 80a0ab15:308; aaa2d938:117; d35abf7f:308.
+      See Challenge.lean line 555, Solution.lean line 1575.
+    lean: Elastic.YangMills.conditional_nonzero
+    module: Solution
+    status: proved
+    note: With strictly positive spacing and C, the displayed lower bound would indeed imply positivity. The premise itself
+      is unresolved.
+  - source: Original record and line references 3ac1f976:279; 3b38bcc3:314; 40f09cd5:314; 80a0ab15:314; aaa2d938:121; d35abf7f:314;
+      filejuly:277. See Challenge.lean line 558, Solution.lean line 1582.
+    lean: Elastic.YangMills.conditional_limit
+    module: Solution
+    status: proved
+    note: For positive spacings tending to zero and a single positive C, the asserted estimate forces the gap to grow beyond
+      every finite bound in the units displayed. This conditional calculation leaves the estimate and the physical continuum
+      limit open.
+  - source: Original record and line references 03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70; 38dd00dd:29; 3aabec7d:37;
+      3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69; 53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178;
+      a104c500:144; aaa2d938:139; bbfd29b1:126; c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185;
+      file2024:70. See Challenge.lean line 561, Solution.lean line 1598.
+    lean: Elastic.YangMills.reported_hours
+    module: Solution
+    status: proved
+    note: All four printed hours are smaller in the numerical diagonalization column. Lean checks the row comparisons only.
+      Repeated tables are copies of the same four data rows.
+  - source: Original record and line references 03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70; 38dd00dd:29; 3aabec7d:37;
+      3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69; 53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178;
+      a104c500:144; aaa2d938:139; bbfd29b1:126; c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185;
+      file2024:70. See Challenge.lean line 563, Solution.lean line 1603.
+    lean: Elastic.YangMills.reported_memory
+    module: Solution
+    status: proved
+    note: All four printed GB entries are smaller in the numerical diagonalization column. Lean checks the row comparisons
+      only. Repeated tables are copies of the same four data rows.
+  - source: Original record and line references file2024:50. See Challenge.lean line 575, Solution.lean line 1623.
+    lean: Elastic.YangMills.plot_can_decrease
+    module: Solution
+    status: proved
+    note: The first plot generator permits a decrease on the first two grid points, as Lean verifies for the scalar formula.
+      Its actual noise samples are missing. The caption supplies no quantitative definition of stabilization.
+  - source: aaa2322b lines 249–249, aaa2322b lines 258–258, aaa2322b lines 279–279. See Challenge.lean line 778, Solution.lean
+      line 2134.
+    lean: OriginalArithmetic.endpoint_identities
+    module: Solution
+    status: proved
+    note: The equality of both ordered coordinates follows by the corresponding real law. It does not establish that the two
+      computed products are in increasing order.
+  - source: aaa2322b lines 289–317. See Challenge.lean line 781, Solution.lean line 2141.
+    lean: OriginalArithmetic.endpoint_example
+    module: Solution
+    status: proved
+    note: For inputs [2,3] and [1,2] the matching endpoints give the printed sum [3,5] and product [2,6].
+  - source: aaa2322b lines 632–632. See Challenge.lean line 786, Solution.lean line 2149.
+    lean: OriginalArithmetic.distributive_inclusion
+    module: Solution
+    status: proved
+    note: Under the exact attainable-range semantics of the four-corner rule, A(B+C) lies inside AB+AC. On the left the same
+      multiplier occurs in both terms. On the right the two multipliers may differ. This addresses a question in the passage.
+  - source: aaa2322b lines 632–632. See Challenge.lean line 788, Solution.lean line 2155.
+    lean: OriginalArithmetic.full_distributivity_iff
+    module: Solution
+    status: proved
+    note: For A=[l,u] the equality A(B+C)=AB+AC holds for every pair of closed real intervals B,C exactly when l=u. Using
+      B=[1,1] and C=[−1,−1], the left is {0}, but the right contains u−l. A singleton multiplier restores equality. This is
+      a new consequence of the recorded definitions.
+  - source: aaa2fa71 lines 34–37. See Challenge.lean line 793, Solution.lean line 2180.
+    lean: OriginalArithmetic.unique_output_test
+    module: Solution
+    status: proved
+    note: The condition under the heading only says that every input has exactly one output. The constant zero map satisfies
+      that sentence but misses 1 and identifies 0 with 1. This refutes sufficiency of that sentence, without denying that
+      bijectivity may be postulated independently.
+  - source: aaa2fa71 lines 49–50. See Challenge.lean line 795, Solution.lean line 2189.
+    lean: OriginalArithmetic.single_output
+    module: Solution
+    status: proved
+    note: Within the preceding single-valued function definition, two distinct outputs for the same input are impossible.
+      A relation with several values or several limiting values would be a separate interpretation.
+  - source: aaa2fa71 lines 38–42. See Challenge.lean line 797, Solution.lean line 2196.
+    lean: OriginalArithmetic.transported_laws_iff
+    module: Solution
+    status: proved
+    note: Assume the bijectivity named in the heading. The extraction drops operation symbols, but its prose distinguishes
+      addition from multiplication. Both preservation laws hold precisely when each operation takes preimages under EN, uses
+      the real operation and maps the result forward.
+  - source: 5091a1bc lines 1–1, 9a8eef42 lines 10–11. See Challenge.lean line 802, Solution.lean line 2216.
+    lean: OriginalArithmetic.real_arithmetic_dichotomy
+    module: Solution
+    status: proved
+    note: Taking the operations on both sides to be ordinary real operations forces EN to be identically zero or the identity.
+      This diagnostic concerns only that interpretation of the earlier extraction. The two operations on a separate elastic
+      codomain need not be the usual real operations. A nonzero map under the ordinary operations preserves one, giving a
+      real ring endomorphism. The zero branch is excluded by bijectivity.
+  - source: 9a8eef42 lines 12–12. See Challenge.lean line 806, Solution.lean line 2237.
+    lean: OriginalArithmetic.difference_law
+    module: Solution
+    status: proved
+    note: For a real-valued EN satisfying the printed addition law, apply it to x−y and y and subtract EN(y).
+  - source: de0cf5b7 lines 35–35. See Challenge.lean line 809, Solution.lean line 2245.
+    lean: OriginalArithmetic.displayed_quadratic
+    module: Solution
+    status: proved
+    note: Taking its decimals exactly gives 0.0002(x−25)²+0.865. The minimum is 0.865, attained only at 25. This checks the
+      polynomial itself.
+  - source: 76fa73e7 lines 11–11. See Challenge.lean line 820, Solution.lean line 2276.
+    lean: OriginalSpirals.equal_radius_iff
+    module: Solution
+    status: proved
+    note: For positive initial radii at a common real parameter, equality of radii is equivalent to equality of log radius
+      plus growth rate times parameter. This is an invertible calculation.
+  - source: 76fa73e7 lines 6–11. See Challenge.lean line 823, Solution.lean line 2288.
+    lean: OriginalSpirals.four_at_one_parameter
+    module: Solution
+    status: proved
+    note: The individual lines contain OCR damage. The diagnostic uses the explicit final exponential law and the four readable
+      rates 0.5, 0.75, 1.0 and 1.25. For positive initial radii a,b,c,d, equal radii at a common real t require equal adjacent
+      log differences and t=4(log a−log b), which also suffice.
+  - source: 76fa73e7 lines 6–11. See Challenge.lean line 831, Solution.lean line 2300.
+    lean: OriginalSpirals.four_intersection_criterion
+    module: Solution
+    status: proved
+    note: For the same reading a unique shared real parameter exists exactly when ac=b² and bd=c². The text leaves initial
+      radii free. This does not assert simultaneous meeting for any particular plot or test intersections at unequal turn
+      parameters.
+  - source: cf607ffb lines 1–1, 7245c837 lines 1–1. See Challenge.lean line 837, Solution.lean line 2322.
+    lean: OriginalSpirals.first_law_consequence
+    module: Solution
+    status: proved
+    note: For differentiable real functions of real time, the printed derivative equality makes E_C−W constant. No particular
+      algorithmic energy or work has been supplied or verified.
+  - source: cf607ffb lines 1–1, 7245c837 lines 1–1. See Challenge.lean line 840, Solution.lean line 2334.
+    lean: OriginalSpirals.second_law_consequence
+    module: Solution
+    status: proved
+    note: For differentiable real entropy on the real line, the derivative sign implies monotonicity. The sign itself remains
+      a conjecture about the intended dynamics.
+  - source: 736fe667 lines 8–16. See Challenge.lean line 848, Solution.lean line 2348.
+    lean: Elastic.FurtherReadings.all_products_equivalent
+    module: Solution
+    status: proved
+    note: The definition quantifies over every pair. Choose b=e and use the right identity. Then a≈e for every a. Symmetry
+      and transitivity imply a≈b for all a,b. Conversely this one-class relation satisfies the formula. The carrier itself
+      can have many elements.
+  - source: 736fe667 lines 27–30. See Challenge.lean line 851, Solution.lean line 2359.
+    lean: Elastic.FurtherReadings.branches_agree
+    module: Solution
+    status: proved
+    note: As two real alternatives, δ+ω and δ−ω agree exactly at ω=0. A set-valued distance or a specified choice of sign
+      would be additional structure.
+  - source: 02b3912b lines 34–44. See Challenge.lean line 852, Solution.lean line 2364.
+    lean: Elastic.FurtherReadings.unobserved_successor
+    module: Solution
+    status: proved
+    note: No finite initial segment forces the next value of an unrestricted sequence. Keep all values up to n+1 and choose
+      the next value one larger than the predicted sum. This identifies the unproved extension in the speculative proof.
+  - source: e2b1a009 lines 32–38. See Challenge.lean line 854, Solution.lean line 2374.
+    lean: Elastic.FurtherReadings.parameter_independent
+    module: Solution
+    status: proved
+    note: Under the displayed recurrence, any two parameter choices sharing the initial two terms give identical sequences,
+      by induction. This is conditional. The source assumes the recurrence and supplies no argument from observed geometry
+      that establishes it.
+  - source: 8ad98fbb lines 25–29. See Challenge.lean line 858, Solution.lean line 2388.
+    lean: Elastic.FurtherReadings.pointwise_bound
+    module: Solution
+    status: proved
+    note: The constant can depend on the motive and the index. If the displayed quantity has a finite real value, the maximum
+      of one and that value proves this scalar bound for each pair. This gives no uniform bound or existence result for the
+      underlying arithmetic objects.
+  - source: 4b4e9de1 lines 27–33. See Challenge.lean line 860, Solution.lean line 2394.
+    lean: Elastic.FurtherReadings.free_offset
+    module: Solution
+    status: proved
+    note: The printed equation compares gradients. In one real dimension, if C has derivative d, the function kC plus a constant
+      has derivative kd and can take any prescribed value at the selected point. A value or boundary condition is required
+      to fix the constant. This tests the inference from gradients only.
+  - source: 650b0294 lines 20–22. See Challenge.lean line 872, Solution.lean line 2412.
+    lean: Elastic.TheChart.zeroSetting
+    module: Solution
+    status: proved
+    note: The initial slider value ε=0 on line 9 gives n³ for every input. It does not recover either of the other growth
+      laws.
+  - source: 650b0294 lines 14–14. See Challenge.lean line 873, Solution.lean line 2421.
+    lean: Elastic.TheChart.phase
+    module: Solution
+    status: proved
+    note: For each integer n from 1 through 20, n/10 lies strictly between zero and π. Every displayed sine factor is positive.
+  - source: 650b0294 lines 21–22. See Challenge.lean line 875, Solution.lean line 2427.
+    lean: Elastic.TheChart.envelope
+    module: Solution
+    status: proved
+    note: On 1≤n≤20 and 0≤ε≤1, the blue value before logarithmic display lies in [n³,2n³]. The check uses exact real arithmetic.
+  - source: 650b0294 lines 14–14. See Challenge.lean line 878, Solution.lean line 2437.
+    lean: Elastic.TheChart.strictlyRises
+    module: Solution
+    status: proved
+    note: Increasing ε strictly raises the blue input at each of the twenty listed integer n. No monotonicity for n beyond
+      the plotted range is claimed.
+  - source: 650b0294 lines 25–27. See Challenge.lean line 880, Solution.lean line 2445.
+    lean: Elastic.TheChart.logarithmicBand
+    module: Solution
+    status: proved
+    note: For 0≤ε≤1 the ordinate lies between log₂(n³) and log₂(n³)+1. The conversion uses the ratio of natural logarithms.
+  - source: 650b0294 lines 20–22. See Challenge.lean line 884, Solution.lean line 2460.
+    lean: Elastic.TheChart.smallIndices
+    module: Solution
+    status: proved
+    note: At every ε in [0,1], the blue input is strictly above 2ⁿ on these eight indices.
+  - source: 650b0294 lines 20–22. See Challenge.lean line 887, Solution.lean line 2466.
+    lean: Elastic.TheChart.outerIndices
+    module: Solution
+    status: proved
+    note: At every ε in [0,1], the blue input is strictly below 2ⁿ at these ten indices.
+  - source: 650b0294 lines 20–22. See Challenge.lean line 890, Solution.lean line 2478.
+    lean: Elastic.TheChart.switchingIndices
+    module: Solution
+    status: proved
+    note: At n=10 and n=11, the blue input starts below 2ⁿ and ends above it as ε goes from zero to one.
+  - source: 650b0294 lines 20–22. See Challenge.lean line 892, Solution.lean line 2486.
+    lean: Elastic.TheChart.realEquality
+    module: Solution
+    status: proved
+    note: With ε free to vary over the real interval [0,1], equality occurs for some ε exactly at n=10 or 11. This continuous
+      parameter is a separate diagnostic from the actual step size.
+  - source: 650b0294 lines 80–84. See Challenge.lean line 894, Solution.lean line 2516.
+    lean: Elastic.TheChart.stepCrossing
+    module: Solution
+    status: proved
+    note: For n=10, the order reverses between ε=0.02 and 0.03. For n=11, it reverses between 0.60 and 0.61. All four inequalities
+      are strict.
+  - source: 650b0294 lines 80–84. See Challenge.lean line 897, Solution.lean line 2523.
+    lean: Elastic.TheChart.noGridEquality
+    module: Solution
+    status: proved
+    note: Among all 20×101 combinations with ε=i/100 and i from 0 through 100, no blue input equals 2ⁿ. This concerns exact
+      data values, independent of drawn interpolation and pixel resolution.
+  - source: d6f37c2f lines 4–4. See Challenge.lean line 899, Solution.lean line 2544.
+    lean: Elastic.TheChart.doubling
+    module: Solution
+    status: proved
+    note: For positive ε₀ the printed critical time gives (1+ε₀) raised to n_c equal to 2. The exponent is real and need not
+      be an integer. The base-two logarithm is the quotient of natural logs.
+  - source: b0019f07 lines 55–60. See Challenge.lean line 910, Solution.lean line 2563.
+    lean: Elastic.SpiralTable.growth
+    module: Solution
+    status: proved
+    note: When every trace power through degree ten is nonnegative, each term of the magnitude at 0.3 is at least 1.5 times
+      its value at 0.2. This explicitly conditional check uses the same operator at both arguments.
+  - source: b0019f07 lines 18–19, b0019f07 lines 24–25, b0019f07 lines 30–31. See Challenge.lean line 912, Solution.lean line
+      2581.
+    lean: Elastic.SpiralTable.printedPairs
+    module: Solution
+    status: proved
+    note: For nonnegative trace powers, these two series_RHS values cannot both be correct for a common operator, even allowing
+      half a unit in the sixth decimal. This tests that hypothesis and the assistant table, without asserting that the original
+      matrix has been recovered.
+  - source: b0019f07 lines 60–60. See Challenge.lean line 918, Solution.lean line 2591.
+    lean: Elastic.SpiralTable.reportedErrors
+    module: Solution
+    status: proved
+    note: Each of the six printed abs_diff numbers in lines 18–31 is below 10⁻⁷. This verifies the comparisons only. It cannot
+      authenticate the six underlying computations.
+  - source: b0019f07 lines 70–71. See Challenge.lean line 925, Solution.lean line 2599.
+    lean: Elastic.SpiralTable.rmsOrder
+    module: Solution
+    status: proved
+    note: In the three printed groups the RMSE entries strictly decrease from σ=0.6 to 1.0 and again to 1.4. This checks the
+      ordering of table entries, without recovering the observations.
+  - source: fc4a83da lines 4–4. See Challenge.lean line 929, Solution.lean line 2604.
+    lean: Elastic.SpiralTable.colourRange
+    module: Solution
+    status: proved
+    note: For an observed value between distinct extrema the fraction lies in [0,1]. A constant array has zero denominator.
+      The formula supplies no fallback for that case.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.

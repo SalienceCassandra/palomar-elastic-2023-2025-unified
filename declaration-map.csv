@@ -1,0 +1,231 @@
+group,declaration,challenge_line,solution_line,source_proof_file,source_proof_line,source_challenge,source_challenge_line,archive_module,archive_line,review_keys,source_records
+Primary,Archive.Pair.addition_commutes,66,72,Solution.lean,69,Challenge.lean,59,OctoberAndDecember.lean,38,E0013,366377fb:20
+Primary,Archive.Pair.multiplication_commutes,67,75,Solution.lean,72,Challenge.lean,63,OctoberAndDecember.lean,41,E0014,366377fb:22
+Primary,Archive.Pair.addition_domain,68,78,Solution.lean,75,Challenge.lean,68,OctoberAndDecember.lean,44,E0010,366377fb:9
+Primary,Archive.Pair.addition_not_closed,69,82,Solution.lean,79,Challenge.lean,73,OctoberAndDecember.lean,48,E0011,366377fb:9
+Primary,Archive.Pair.multiplication_closed,70,87,Solution.lean,84,Challenge.lean,77,OctoberAndDecember.lean,53,E0012,366377fb:13
+Primary,Archive.Pair.addition_associativity_refuted,77,99,Solution.lean,96,Challenge.lean,82,OctoberAndDecember.lean,65,E0015,366377fb:28
+Primary,Archive.Pair.multiplication_associativity_refuted,78,104,Solution.lean,101,Challenge.lean,86,OctoberAndDecember.lean,70,E0016,366377fb:28
+Primary,Archive.Pair.both_groupings,80,110,Solution.lean,107,Challenge.lean,90,OctoberAndDecember.lean,76,E0009,366377fb:8
+Primary,Elastic.RealRanges.real_interval_ranges,120,162,Solution.lean,159,Challenge.lean,137,OctoberAndDecember.lean,128,E0030; E0121; E0124; E0125; E0132; E0139; E0144; E0145; E0148; E0154; E0155,08fc5691:14; 167af624:14; 167af624:15; 2d250fe8:41; 68758538:23; 6b20a243:11; 89eafcac:17; 89eafcac:21; b410a72c:8; b410a72c:9; f6bbbcaf:11
+Primary,Elastic.RealRanges.real_interval_laws,125,192,Solution.lean,189,Challenge.lean,146,OctoberAndDecember.lean,158,E0122; E0126; E0127; E0128; E0129,167af624:24; 167af624:25; 167af624:43; 167af624:44; 2d250fe8:42
+Primary,Elastic.RealRanges.probability_product,129,211,Solution.lean,208,Challenge.lean,155,OctoberAndDecember.lean,177,E0031,08fc5691:27
+Primary,Archive.ODE.solution_iff,135,234,Solution.lean,231,Challenge.lean,170,OctoberAndDecember.lean,200,E0032,08fc5691:32
+Primary,Archive.ODE.endpoint_bounds,137,261,Solution.lean,258,Challenge.lean,177,OctoberAndDecember.lean,227,E0033,08fc5691:35
+Primary,Archive.ODE.attainable_iff,140,281,Solution.lean,278,Challenge.lean,185,OctoberAndDecember.lean,247,E0034,08fc5691:35
+PhysicalModels,Archive.Continuum.nonzero_first_order,161,323,Solution.lean,320,PhysicalModelsChallenge.lean,53,OctoberAndDecember.lean,289,,
+PhysicalModels,Archive.Continuum.balanced,163,337,Solution.lean,334,PhysicalModelsChallenge.lean,58,OctoberAndDecember.lean,303,,
+PhysicalModels,Archive.Continuum.definition_and_conservation_insufficient,166,347,Solution.lean,344,PhysicalModelsChallenge.lean,66,OctoberAndDecember.lean,313,E0650,25965c2c:17
+PhysicalModels,Archive.Continuum.compatible_profile,172,362,Solution.lean,359,PhysicalModelsChallenge.lean,77,OctoberAndDecember.lean,328,E0651,25965c2c:17
+Primary,Source23.early_rules,189,396,Solution.lean,393,Challenge.lean,113,Statements.lean,20,E0116; E0117,95a8ddd6:40; 95a8ddd6:42
+Foundations,Source23.early_example,191,403,Solution.lean,400,FoundationsChallenge.lean,89,Statements.lean,27,E0118,95a8ddd6:45
+Primary,Source23.paired_is_not_closed,192,406,Solution.lean,403,Challenge.lean,119,Statements.lean,30,E0114,95a8ddd6:28
+Foundations,Source23.ordinary_power_sets,193,412,Solution.lean,409,FoundationsChallenge.lean,93,Statements.lean,36,E0119,2d250fe8:6
+Foundations,Source23.singleton,194,415,Solution.lean,412,FoundationsChallenge.lean,98,Statements.lean,39,E0130; E0137; E0153,6b20a243:6; 89eafcac:10; f6bbbcaf:6
+Foundations,Source23.midpoint,195,417,Solution.lean,414,FoundationsChallenge.lean,102,Statements.lean,41,E0156,89eafcac:37
+Foundations,Source23.difference,196,421,Solution.lean,418,FoundationsChallenge.lean,107,Statements.lean,45,E0147,68758538:22
+Foundations,Source23.overlap,197,431,Solution.lean,428,FoundationsChallenge.lean,112,Statements.lean,55,E0157,b18f33b0:10
+Foundations,Source23.exponential,199,439,Solution.lean,436,FoundationsChallenge.lean,118,Statements.lean,63,E0151,f608fffb:9
+Foundations,Source23.interval_identities,200,443,Solution.lean,440,FoundationsChallenge.lean,123,Statements.lean,67,E0133; E0140,6b20a243:13; f6bbbcaf:13
+Foundations,Source23.no_additive_inverse,202,449,Solution.lean,446,FoundationsChallenge.lean,130,Statements.lean,73,E0134; E0141,6b20a243:14; f6bbbcaf:14
+Foundations,Source23.no_multiplicative_inverse,203,456,Solution.lean,453,FoundationsChallenge.lean,135,Statements.lean,80,E0135; E0142,6b20a243:14; f6bbbcaf:14
+Mappings,Source23.real_outputs,206,467,Solution.lean,464,MappingsChallenge.lean,137,Statements.lean,91,E0165; E0166,9fd823c8:11; 9fd823c8:17
+Mappings,Source23.swap_failure,207,470,Solution.lean,467,MappingsChallenge.lean,142,Statements.lean,94,E0169; E0170; E0173; E0174,aff38d83:11; aff38d83:17; f4c89e4a:19; f4c89e4a:33
+Matrices,Source23.determinant_failure,208,485,Solution.lean,482,MatricesChallenge.lean,101,Statements.lean,109,E0171; E0176,aff38d83:43; f4c89e4a:59
+Matrices,Source23.cramer_failure,209,492,Solution.lean,489,MatricesChallenge.lean,107,Statements.lean,116,E0172,aff38d83:45
+Mappings,Source23.open_operations,210,498,Solution.lean,495,MappingsChallenge.lean,147,Statements.lean,122,E0412; E0413; E0414,e86cd2ee:29; e86cd2ee:35; e86cd2ee:43
+Foundations,Source23.sum_bound,213,503,Solution.lean,500,FoundationsChallenge.lean,142,Statements.lean,127,E0383; E0401,693645a3:29; ebf95631:17
+Foundations,Source23.signed_bound_failure,215,508,Solution.lean,505,FoundationsChallenge.lean,148,Statements.lean,132,E0384; E0402,693645a3:47; ebf95631:24
+Foundations,Source23.probability,216,515,Solution.lean,512,FoundationsChallenge.lean,154,Statements.lean,139,E0387,4bd9060f:24
+Mappings,Source23.fundamental,217,518,Solution.lean,515,MappingsChallenge.lean,153,Statements.lean,142,E0396,b56f47e8:52
+Mappings,Source23.derivative_failure,219,523,Solution.lean,520,MappingsChallenge.lean,159,Statements.lean,147,E0394,b56f47e8:26
+Mappings,Source23.superposition_failure,220,530,Solution.lean,527,MappingsChallenge.lean,164,Statements.lean,154,E0399,954cf0ba:38
+Matrices,Source23.rank_varies,222,538,Solution.lean,535,MatricesChallenge.lean,113,Statements.lean,162,E0403,693645a3:58
+Matrices,Source23.transpose_product,223,543,Solution.lean,540,MatricesChallenge.lean,119,Statements.lean,167,E0525,5e1c9833:27
+Matrices,Source23.determinant_product,224,546,Solution.lean,543,MatricesChallenge.lean,124,Statements.lean,170,E0527,5e1c9833:62
+Matrices,Source23.determinant_guard,225,549,Solution.lean,546,MatricesChallenge.lean,129,Statements.lean,173,E0535,12cf9ef5:25
+Matrices,Source23.singular_perturbation,227,556,Solution.lean,553,MatricesChallenge.lean,134,Statements.lean,180,E0534,12cf9ef5:9
+Matrices,Source23.orthogonality_failure,229,563,Solution.lean,560,MatricesChallenge.lean,140,Statements.lean,187,E0536,12cf9ef5:49
+Foundations,Source23.set_example,230,568,Solution.lean,565,FoundationsChallenge.lean,159,Statements.lean,192,E0083; E0084,2eb50f98:14; 2eb50f98:20
+Foundations,Source23.elastic_and,232,576,Solution.lean,573,FoundationsChallenge.lean,165,Statements.lean,200,E0085,2eb50f98:27
+Foundations,Source23.parity_does_not_determine_thirteen,233,579,Solution.lean,576,FoundationsChallenge.lean,170,Statements.lean,203,E0086,2eb50f98:54
+Foundations,Source23.group_claim,236,585,Solution.lean,582,FoundationsChallenge.lean,175,Statements.lean,209,E0087; E0088,fc33a69f:11; fc33a69f:16
+Foundations,Source23.rational_distance,238,593,Solution.lean,590,FoundationsChallenge.lean,182,Statements.lean,217,E0090,fc33a69f:38
+Mappings,Source23.derivative_commutation_failure,239,596,Solution.lean,593,MappingsChallenge.lean,170,Statements.lean,220,E0203; E0209,8231675d:29; 919b2c47:17
+Mappings,Source23.primitive_commutation_failure,241,605,Solution.lean,602,MappingsChallenge.lean,176,Statements.lean,229,E0204,8231675d:36
+Foundations,Source23.disjoint_probability_ranges,242,613,Solution.lean,610,FoundationsChallenge.lean,187,Statements.lean,237,E0388; E0389; E0391; E0392,72bccdba:23; 72bccdba:29; 9570c94a:25; 9570c94a:31
+Matrices,Source23.transpose_step_failure,244,620,Solution.lean,617,MatricesChallenge.lean,145,Statements.lean,244,E0526,5e1c9833:33
+Foundations,Source23.invalid_probability_band,245,626,Solution.lean,623,FoundationsChallenge.lean,194,Statements.lean,250,E0386,4bd9060f:19
+Matrices,Source23.qr_failure,247,635,Solution.lean,632,MatricesChallenge.lean,150,Statements.lean,259,E0464; E0504,22f114d6:39; c6a9b5a6:33
+Matrices,Source23.lu_existence_failure,249,640,Solution.lean,637,MatricesChallenge.lean,155,Statements.lean,264,E0467,14a65225:29
+Matrices,Source23.lu_unique_failure,250,643,Solution.lean,640,MatricesChallenge.lean,159,Statements.lean,267,E0468,14a65225:33
+Foundations,Source23.lp_failure,251,647,Solution.lean,644,FoundationsChallenge.lean,199,Statements.lean,271,E0520,84707e42:75
+Foundations,Source23.minimax_direction_failure,252,653,Solution.lean,650,FoundationsChallenge.lean,204,Statements.lean,277,E0518,84707e42:21
+Foundations,Source23.pure_nash_failure,253,656,Solution.lean,653,FoundationsChallenge.lean,209,Statements.lean,280,E0519,84707e42:37
+Foundations,Source23.scalar_closure_failure,256,665,Solution.lean,662,FoundationsChallenge.lean,215,Statements.lean,289,E0435,ec20cc12:40
+Matrices,Source23.product_rank,257,673,Solution.lean,670,MatricesChallenge.lean,164,Statements.lean,297,E0450,7fd8938c:54
+Mappings,Source23.superposition_nonunique,259,678,Solution.lean,675,MappingsChallenge.lean,182,Statements.lean,302,E0400,954cf0ba:52
+Foundations,Source23.elastic_lines,260,685,Solution.lean,682,FoundationsChallenge.lean,221,Statements.lean,309,E0408,9e0fc218:35
+Foundations,Source23.triangle_area_bounds,262,692,Solution.lean,689,FoundationsChallenge.lean,227,Statements.lean,316,E0409,9e0fc218:41
+Mappings,Source23.rational_continuity_impossible,275,721,Solution.lean,718,MappingsChallenge.lean,100,Calculus.lean,17,E0102,544b6685:47
+Mappings,Source23.doubled_step,283,743,Solution.lean,740,MappingsChallenge.lean,105,Calculus.lean,39,E0091,a17d6c35:14
+Foundations,Source23.threshold_one,285,753,Solution.lean,750,FoundationsChallenge.lean,47,Calculus.lean,49,E0093,a17d6c35:41
+Matrices,Source23.trace_and_determinant,287,756,Solution.lean,753,MatricesChallenge.lean,37,Calculus.lean,52,E0529; E0530,2df4550b:31; 2df4550b:56
+Foundations,Source23.center_band,289,761,Solution.lean,758,FoundationsChallenge.lean,51,Calculus.lean,57,E0039,76580362:38
+Foundations,Source23.union_expands,290,763,Solution.lean,760,FoundationsChallenge.lean,55,Calculus.lean,59,E0070; E0078,1adeca6c:26; 9110a39e:34
+Mappings,Source23.unique_image,292,767,Solution.lean,764,MappingsChallenge.lean,111,Calculus.lean,63,E0178,11efd086:10
+Mappings,Source23.unique_image_insufficient,293,770,Solution.lean,767,MappingsChallenge.lean,115,Calculus.lean,66,E0177,11efd086:10
+Foundations,Source23.factorization_counterexample,295,776,Solution.lean,773,FoundationsChallenge.lean,59,Calculus.lean,72,E0187,65b10988:22
+Foundations,Source23.binomial_discrepancy,297,785,Solution.lean,782,FoundationsChallenge.lean,64,Calculus.lean,81,E0297,fb14839e:44
+Mappings,Source23.typed_closure,299,793,Solution.lean,790,MappingsChallenge.lean,120,Calculus.lean,89,E0547,0f5ae09c:42
+Mappings,Source23.continuity_does_not_supply_preimages,300,796,Solution.lean,793,MappingsChallenge.lean,125,Calculus.lean,92,E0549,0f5ae09c:51
+Mappings,Source23.typed_associativity_failure,301,802,Solution.lean,799,MappingsChallenge.lean,130,Calculus.lean,98,E0550,0f5ae09c:57
+Foundations,Source23.edgeless_graph,305,816,Solution.lean,813,FoundationsChallenge.lean,69,Calculus.lean,112,E0049,c34485ba:34
+Foundations,Source23.conflicting_membership,308,823,Solution.lean,820,FoundationsChallenge.lean,76,Calculus.lean,119,E0108,ea19bcac:33
+Foundations,Source23.irrational_translation,310,832,Solution.lean,829,FoundationsChallenge.lean,81,Calculus.lean,128,E0105,ea19bcac:10
+Matrices,Source23.determinant_sum,322,853,Solution.lean,850,MatricesChallenge.lean,43,More.lean,17,E0443,fcb88662:30
+Matrices,Source23.det_and_inverse,323,863,Solution.lean,860,MatricesChallenge.lean,49,More.lean,27,E0445,fcb88662:50
+Matrices,Source23.residual_null,325,867,Solution.lean,864,MatricesChallenge.lean,54,More.lean,31,E0494,9e383127:16
+Matrices,Source23.projection_failure,328,871,Solution.lean,868,MatricesChallenge.lean,60,More.lean,35,E0500,8d1ae5b8:41
+Matrices,Source23.cholesky_failure,329,875,Solution.lean,872,MatricesChallenge.lean,65,More.lean,39,E0472,5789a825:30
+Matrices,Source23.cholesky_necessity_failure,330,880,Solution.lean,877,MatricesChallenge.lean,71,More.lean,44,E0471,5789a825:26
+Matrices,Source23.equality_spectrum_failure,331,884,Solution.lean,881,MatricesChallenge.lean,76,More.lean,48,E0175,f4c89e4a:55
+Matrices,Source23.qr_iteration_failure,337,895,Solution.lean,892,MatricesChallenge.lean,84,More.lean,59,E0475,424f8c01:25
+Matrices,Source23.power_axis,340,911,Solution.lean,908,MatricesChallenge.lean,91,More.lean,75,E0479,f2cb72e2:26
+Mappings,Archive.November.coverageStep,356,935,Solution.lean,932,MappingsChallenge.lean,192,November.lean,12,E0548; E0555,0f5ae09c:51; 1951d867:43
+Mappings,Archive.November.compatibilityStep,358,945,Solution.lean,942,MappingsChallenge.lean,198,November.lean,22,E0551; E0558,0f5ae09c:73; 1951d867:65
+Mappings,Archive.November.lastCalculation,361,955,Solution.lean,952,MappingsChallenge.lean,206,November.lean,32,E0552; E0557,0f5ae09c:73; 1951d867:63
+Series,Archive.November.affineLine,365,968,Solution.lean,965,SeriesChallenge.lean,98,November.lean,45,E1094,4f8fa82a:49
+Spirals,Archive.Spiral.radialDifference,376,984,Solution.lean,981,SpiralsChallenge.lean,88,Spiral.lean,17,E0573,1c13980d:18
+Spirals,Archive.Spiral.fixedAngularGap,378,988,Solution.lean,985,SpiralsChallenge.lean,93,Spiral.lean,21,E0578,86adc534:9
+Spirals,Archive.Spiral.radialIntegral,380,993,Solution.lean,990,SpiralsChallenge.lean,98,Spiral.lean,26,E0580,86adc534:21
+Spirals,Archive.Spiral.amplitudeDerivative,383,1009,Solution.lean,1006,SpiralsChallenge.lean,104,Spiral.lean,42,E0581; E0587,86adc534:26; d1e8c055:11
+Spirals,Archive.Spiral.triangleStep,386,1018,Solution.lean,1015,SpiralsChallenge.lean,110,Spiral.lean,51,E0574; E0583,86adc534:48; 98af4502:11
+Spirals,Archive.Spiral.positiveResponse,388,1029,Solution.lean,1026,SpiralsChallenge.lean,115,Spiral.lean,62,E0577; E0582; E0586,86adc534:28; 86adc534:61; 98af4502:24
+Spirals,Archive.Spiral.incorrectAntiderivative,390,1042,Solution.lean,1039,SpiralsChallenge.lean,120,Spiral.lean,75,E0575; E0584,86adc534:49; 98af4502:12
+Spirals,Archive.Spiral.failedIncrementBound,392,1049,Solution.lean,1046,SpiralsChallenge.lean,126,Spiral.lean,82,E0576; E0585,86adc534:58; 98af4502:21
+Spirals,Archive.Spiral.radialIsNotArc,395,1075,Solution.lean,1072,SpiralsChallenge.lean,133,Spiral.lean,108,E0579; E0608,86adc534:20; b9ff6eb1:47
+Spirals,Archive.Spiral.inverseFailure,397,1088,Solution.lean,1085,SpiralsChallenge.lean,138,Spiral.lean,121,E0572,1c13980d:11
+Spirals,Archive.Spiral.helixEnd,399,1097,Solution.lean,1094,SpiralsChallenge.lean,144,Spiral.lean,130,E0628; E0629,6be76f4f:5; 8413d41d:10
+Spirals,Archive.Spiral.vanishingRadius,401,1104,Solution.lean,1101,SpiralsChallenge.lean,149,Spiral.lean,137,E0595,d20b3c2e:23
+Spirals,Archive.Spiral.varianceCollision,403,1112,Solution.lean,1109,SpiralsChallenge.lean,154,Spiral.lean,145,E0618; E0620,aaa2b3ce:6; cb4a896c:9
+Spirals,Archive.Spiral.repeatedSample,405,1121,Solution.lean,1118,SpiralsChallenge.lean,160,Spiral.lean,154,E0615; E1019; E1024,77424a49:88; aaa2b974:21; dc390d74:26
+Spirals,Archive.Spiral.seriesDiverges,409,1134,Solution.lean,1131,SpiralsChallenge.lean,169,Spiral.lean,167,E1023,dc390d74:11
+Spirals,Archive.Spiral.invalidLambdaValue,411,1148,Solution.lean,1145,SpiralsChallenge.lean,174,Spiral.lean,181,E0599,a05d51a2:20
+Spirals,Archive.Spiral.negativeLengthMass,413,1153,Solution.lean,1150,SpiralsChallenge.lean,179,Spiral.lean,186,E0607,b9ff6eb1:37
+Spirals,Archive.Spiral.sampledTurnImpossible,415,1166,Solution.lean,1163,SpiralsChallenge.lean,185,Spiral.lean,199,E0563; E0631,e32c34bd:10; e48a8d0d:8
+Spirals,Archive.Spiral.continuousLabels,426,1186,Solution.lean,1183,SpiralsChallenge.lean,62,Image.lean,18,E0616; E0617; E1020; E1028,77424a49:88; 8dab27af:50; a8cc0c6f:40; aaa2b974:21
+Spirals,Archive.Spiral.finiteEncodingImpossible,430,1196,Solution.lean,1193,SpiralsChallenge.lean,70,Image.lean,28,E0621; E0624,aaa261ad:8; dac2f521:11
+Spirals,Archive.Spiral.equalRuntimes,433,1213,Solution.lean,1210,SpiralsChallenge.lean,78,Image.lean,45,E0818; E0969,10a10402:46; 4fb9bdb7:50
+Spirals,Archive.Spiral.pitch,435,1218,Solution.lean,1215,SpiralsChallenge.lean,83,Image.lean,50,E0606,77f2bd8e:35
+Rates,Archive.LogScale.curvatureFailure,450,1238,Solution.lean,1235,RatesChallenge.lean,159,LogScale.lean,23,E0644,a91995fa:8
+Rates,Archive.LogScale.amplitudeAtZero,453,1248,Solution.lean,1245,RatesChallenge.lean,166,LogScale.lean,33,E0645,a91995fa:15
+Rates,Archive.LogScale.susceptibilityFailure,455,1279,Solution.lean,1276,RatesChallenge.lean,171,LogScale.lean,64,E0646,a91995fa:15
+Rates,Archive.Cost.rounded_seconds,467,1298,Solution.lean,1295,RatesChallenge.lean,54,Rates.lean,15,E0952; E0953; E0954,aaa2771e:11; aaa2771e:24; aaa299a6:151
+Rates,Archive.Cost.positive_phase,476,1314,Solution.lean,1311,RatesChallenge.lean,61,Rates.lean,31,E0955,aaa2bef7:34
+Rates,Archive.Cost.afterLarger,478,1342,Solution.lean,1339,RatesChallenge.lean,66,Rates.lean,59,E0655; E0658; E0661,8d196a82:8; 9d2a4a2c:8; a26e9392:8
+Rates,Archive.Cost.flatImpossible,480,1348,Solution.lean,1345,RatesChallenge.lean,72,Rates.lean,65,E0656; E0659; E0662,8d196a82:8; 9d2a4a2c:8; a26e9392:8
+Rates,Archive.Cost.band,483,1356,Solution.lean,1353,RatesChallenge.lean,77,Rates.lean,73,E0947,b4e16fc5:17
+Rates,Archive.Cost.firstPrintedIndex,484,1364,Solution.lean,1361,RatesChallenge.lean,81,Rates.lean,81,E0948,b4e16fc5:38
+Rates,Archive.Cost.aboveFromFive,485,1379,Solution.lean,1376,RatesChallenge.lean,86,Rates.lean,96,E0949,b4e16fc5:39
+Rates,Archive.Cost.cubeAtTwo,487,1389,Solution.lean,1386,RatesChallenge.lean,90,Rates.lean,106,E0950,31cd4960:24
+Rates,Archive.Cost.logdetPrinted,489,1395,Solution.lean,1392,RatesChallenge.lean,94,Rates.lean,112,E1089,a7cd482e:25
+Spirals,Archive.Cost.fiveNotSampled,493,1402,Solution.lean,1399,SpiralsChallenge.lean,30,Rates.lean,119,E0630; E0632; E0635; E0636; E0637,081ffff3:22; 1d7190e6:19; 2b775acb:19; 4b4c2378:19; e32c34bd:19
+Spirals,Archive.Cost.liftDifference,494,1409,Solution.lean,1406,SpiralsChallenge.lean,35,Rates.lean,126,E0633,e32c34bd:19
+Rates,Archive.Cost.modulation,496,1415,Solution.lean,1412,RatesChallenge.lean,100,Rates.lean,132,E0740; E0742,46dbd032:26; 5793bdbe:26
+Rates,Elastic.EarlyView.septemberScale,507,1437,Solution.lean,1434,RatesChallenge.lean,110,September.lean,17,,
+Rates,Elastic.EarlyView.septemberBand,511,1446,Solution.lean,1443,RatesChallenge.lean,117,September.lean,26,,
+Rates,Elastic.EarlyView.septemberDerivative,514,1454,Solution.lean,1451,RatesChallenge.lean,123,September.lean,34,,
+Rates,Elastic.EarlyView.septemberOrder,517,1467,Solution.lean,1464,RatesChallenge.lean,129,September.lean,47,,
+Rates,Elastic.EarlyView.septemberClamp,519,1480,Solution.lean,1477,RatesChallenge.lean,135,September.lean,60,E1080,69f165ab:157
+Rates,Elastic.EarlyView.septemberClampedScale,522,1488,Solution.lean,1485,RatesChallenge.lean,141,September.lean,68,E1082,69f165ab:157
+Rates,Elastic.EarlyView.septemberClampedOrder,526,1498,Solution.lean,1495,RatesChallenge.lean,148,September.lean,78,E1081,69f165ab:157
+PhysicalModels,Elastic.YangMills.gap_order,547,1541,Solution.lean,1538,PhysicalModelsChallenge.lean,98,YangMills.lean,27,E0701; E0704; E0709,0fa8c86b:53; 71fcb210:50; be6e68eb:53
+PhysicalModels,Elastic.YangMills.june_example,549,1545,Solution.lean,1542,PhysicalModelsChallenge.lean,102,YangMills.lean,31,E0706; E0711,0fa8c86b:127; be6e68eb:127
+PhysicalModels,Elastic.YangMills.gershgorin,552,1551,Solution.lean,1548,PhysicalModelsChallenge.lean,107,YangMills.lean,37,E0718; E0730; E0750; E0760; E0765; E0777; E0796; E0807; E0833,3ac1f976:239; 3b38bcc3:274; 40f09cd5:274; 80a0ab15:274; a71fe150:92; aaa2d938:94; bbfd29b1:89; d35abf7f:274; filejuly:238
+PhysicalModels,Elastic.YangMills.conditional_nonzero,555,1575,Solution.lean,1572,PhysicalModelsChallenge.lean,113,YangMills.lean,61,E0722; E0734; E0754; E0769; E0781; E0837,3ac1f976:273; 3b38bcc3:308; 40f09cd5:308; 80a0ab15:308; aaa2d938:117; d35abf7f:308
+PhysicalModels,Elastic.YangMills.conditional_limit,558,1582,Solution.lean,1579,PhysicalModelsChallenge.lean,118,YangMills.lean,68,E0723; E0735; E0755; E0762; E0770; E0782; E0838,3ac1f976:279; 3b38bcc3:314; 40f09cd5:314; 80a0ab15:314; aaa2d938:121; d35abf7f:314; filejuly:277
+PhysicalModels,Elastic.YangMills.reported_hours,561,1598,Solution.lean,1595,PhysicalModelsChallenge.lean,125,YangMills.lean,84,E0726; E0738; E0758; E0773; E0785; E0799; E0810; E0824; E0841; E0852; E0859; E0864; E0870; E0872; E0877; E0883; E0888; E0895; E0901; E0905; E0910; E0917; E0924; E0930; E0935,03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70; 38dd00dd:29; 3aabec7d:37; 3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69; 53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178; a104c500:144; aaa2d938:139; bbfd29b1:126; c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185; file2024:70
+PhysicalModels,Elastic.YangMills.reported_memory,563,1603,Solution.lean,1600,PhysicalModelsChallenge.lean,131,YangMills.lean,89,E0727; E0739; E0759; E0774; E0786; E0800; E0811; E0825; E0842; E0853; E0860; E0865; E0871; E0873; E0878; E0884; E0889; E0896; E0902; E0906; E0911; E0918; E0925; E0931; E0936,03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70; 38dd00dd:29; 3aabec7d:37; 3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69; 53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178; a104c500:144; aaa2d938:139; bbfd29b1:126; c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185; file2024:70
+PhysicalModels,Elastic.YangMills.plot_can_decrease,575,1623,Solution.lean,1620,PhysicalModelsChallenge.lean,137,YangMills.lean,109,E0823,file2024:50
+Mappings,Elastic.Source25.sequence_limit,609,1678,Solution.lean,1675,MappingsChallenge.lean,50,Source25.lean,30,E0983; E1003; E1064,2e29b26b:103; 6f8efd60:103; afb711e6:103
+Mappings,Elastic.Source25.order_preserved,611,1684,Solution.lean,1681,MappingsChallenge.lean,56,Source25.lean,36,E0984; E1004; E1065,2e29b26b:121; 6f8efd60:121; afb711e6:121
+Mappings,Elastic.Source25.shift_allowed,613,1689,Solution.lean,1686,MappingsChallenge.lean,61,Source25.lean,41,,
+Mappings,Elastic.Source25.arithmetic_failure,615,1699,Solution.lean,1696,MappingsChallenge.lean,65,Source25.lean,51,E0980; E0981; E0982; E1000; E1001; E1002; E1061; E1062; E1063,2e29b26b:73; 2e29b26b:78; 2e29b26b:80; 6f8efd60:73; 6f8efd60:78; 6f8efd60:80; afb711e6:73; afb711e6:78; afb711e6:80
+Mappings,Elastic.Source25.derivative_failure,618,1709,Solution.lean,1706,MappingsChallenge.lean,74,Source25.lean,61,E0990; E1010; E1071,2e29b26b:173; 6f8efd60:173; afb711e6:173
+Mappings,Elastic.Source25.antiderivative_failure,621,1724,Solution.lean,1721,MappingsChallenge.lean,81,Source25.lean,76,E0991; E1011; E1072,2e29b26b:175; 6f8efd60:175; afb711e6:175
+Coordinates,Elastic.Source25.oct6_first_range,624,1736,Solution.lean,1733,CoordinatesChallenge.lean,75,Source25.lean,88,E1125,29417e2e:10
+Coordinates,Elastic.Source25.oct6_second_range,626,1740,Solution.lean,1737,CoordinatesChallenge.lean,80,Source25.lean,92,E1128,8e30b111:11
+Coordinates,Elastic.Source25.centered_digits,631,1747,Solution.lean,1744,CoordinatesChallenge.lean,85,Source25.lean,99,E1130,ba639b32:4
+Coordinates,Elastic.Source25.range_counts,634,1761,Solution.lean,1758,CoordinatesChallenge.lean,91,Source25.lean,113,E1124,29417e2e:6
+Coordinates,Elastic.Source25.alpha_channel,648,1780,Solution.lean,1777,CoordinatesChallenge.lean,97,Source25.lean,132,E1139,aad4cc9e:27
+Coordinates,Elastic.Source25.frame_schedule,650,1788,Solution.lean,1785,CoordinatesChallenge.lean,102,Source25.lean,140,E1142,5c2be70f:56
+Mappings,Elastic.Source25.ode_alternatives,664,1807,Solution.lean,1804,MappingsChallenge.lean,88,Source25.lean,159,E1022,f21dc0b0:51
+Coordinates,Elastic.Source25.matrix_claim_fails,667,1821,Solution.lean,1818,CoordinatesChallenge.lean,107,Source25.lean,173,E1038,a0e7d11a:10
+Coordinates,Elastic.Source25.printed_time_order,669,1826,Solution.lean,1823,CoordinatesChallenge.lean,113,Source25.lean,178,E1039,a0e7d11a:10
+Coordinates,Elastic.Source25.sample_count,679,1839,Solution.lean,1836,CoordinatesChallenge.lean,117,Source25.lean,191,E1086,69f165ab:170
+Coordinates,Elastic.Source25.fibonacci_last_digit,681,1842,Solution.lean,1839,CoordinatesChallenge.lean,121,Source25.lean,194,E1143,2fc451de:21
+Coordinates,Elastic.Source25.compass_step,683,1857,Solution.lean,1854,CoordinatesChallenge.lean,126,Source25.lean,209,E1107,a06bee8c:1
+Coordinates,Elastic.Source25.turning_step,687,1864,Solution.lean,1861,CoordinatesChallenge.lean,132,Source25.lean,216,E1121,5d461154:20
+Coordinates,Elastic.Source25.rotation_step,691,1871,Solution.lean,1868,CoordinatesChallenge.lean,138,Source25.lean,223,E1120,f1e80ae7:16
+Coordinates,Elastic.Source25.subscript_failure,694,1880,Solution.lean,1877,CoordinatesChallenge.lean,144,Source25.lean,232,E1114; E1115; E1116; E1117,89dd6bea:14; 98ea689e:9; eae745f6:15; fdc3e149:13
+Coordinates,Elastic.Source25.highlight_indices,696,1885,Solution.lean,1882,CoordinatesChallenge.lean,149,Source25.lean,237,E1097,ec3c96ad:2
+Coordinates,Elastic.Source25.shell_size,697,1888,Solution.lean,1885,CoordinatesChallenge.lean,154,Source25.lean,240,E1102,ed64247a:26
+Coordinates,Elastic.Source25.digit_scale,699,1892,Solution.lean,1889,CoordinatesChallenge.lean,158,Source25.lean,244,E1134,7610004f:20
+Series,Archive.Further.diagonalLimit,709,1906,Solution.lean,1903,SeriesChallenge.lean,107,Records.lean,16,E1044,2c0692b8:123
+Series,Archive.Further.binomialMass,711,1924,Solution.lean,1921,SeriesChallenge.lean,112,Records.lean,34,E1045,2c0692b8:125
+Series,Archive.Further.noPeriodicBooths,713,1931,Solution.lean,1928,SeriesChallenge.lean,117,Records.lean,41,E1046,2c0692b8:138
+Series,Archive.Further.successorZeta,716,1945,Solution.lean,1942,SeriesChallenge.lean,123,Records.lean,55,E1047,2c0692b8:147
+Series,Archive.Further.shellOutside,719,1958,Solution.lean,1955,SeriesChallenge.lean,130,Records.lean,68,E1059,395a98dc:26
+Spirals,Archive.Further.mayEndpoints,722,1967,Solution.lean,1964,SpiralsChallenge.lean,44,Records.lean,77,E1031,cb5dd88b:12
+Spirals,Archive.Further.depthRadius,728,1988,Solution.lean,1985,SpiralsChallenge.lean,52,Records.lean,98,E1138,aad4cc9e:16
+Series,Archive.Further.exponentMismatch,730,1994,Solution.lean,1991,SeriesChallenge.lean,136,Records.lean,104,E0962,22b0c94f:79
+Series,Archive.Further.regularAtOne,732,2002,Solution.lean,1999,SeriesChallenge.lean,141,Records.lean,112,E0958,22b0c94f:57
+Series,Archive.Further.positivityNotIdentity,734,2008,Solution.lean,2005,SeriesChallenge.lean,146,Records.lean,118,E0964,22b0c94f:97
+Series,Archive.Further.offLineZero,736,2012,Solution.lean,2009,SeriesChallenge.lean,150,Records.lean,122,E0963,22b0c94f:93
+Series,Archive.Further.gapTest,740,2031,Solution.lean,2028,SeriesChallenge.lean,157,Records.lean,141,E0965,b3f9cc74:6
+Series,Archive.ElasticZeta.entireTest,759,2065,Solution.lean,2062,SeriesChallenge.lean,60,Zeta.lean,20,,
+Series,Archive.ElasticZeta.lineValue,760,2069,Solution.lean,2066,SeriesChallenge.lean,64,Zeta.lean,24,,
+Series,Archive.ElasticZeta.linePositive,761,2075,Solution.lean,2072,SeriesChallenge.lean,68,Zeta.lean,30,E0944,e627211b:93
+Series,Archive.ElasticZeta.positiveDoesNotMeanOne,762,2084,Solution.lean,2081,SeriesChallenge.lean,73,Zeta.lean,39,E0946,e627211b:97
+Series,Archive.ElasticZeta.stripZero,763,2090,Solution.lean,2087,SeriesChallenge.lean,77,Zeta.lean,45,E0945,e627211b:93
+Series,Archive.ElasticZeta.exponentSplit,765,2100,Solution.lean,2097,SeriesChallenge.lean,83,Zeta.lean,55,E0943,e627211b:79
+Series,Archive.ElasticZeta.noPoleAtOneForTwo,766,2107,Solution.lean,2104,SeriesChallenge.lean,89,Zeta.lean,62,E0940,e627211b:57
+Further,OriginalArithmetic.endpoint_identities,778,2134,Further/Solution.lean,42,Further/Challenge.lean,32,,,F006 F007 F008,"aaa2322b lines 249–249, aaa2322b lines 258–258, aaa2322b lines 279–279"
+Further,OriginalArithmetic.endpoint_example,781,2141,Further/Solution.lean,49,Further/Challenge.lean,36,,,F009,aaa2322b lines 289–317
+Further,OriginalArithmetic.distributive_inclusion,786,2149,Further/Solution.lean,57,Further/Challenge.lean,42,,,F011,aaa2322b lines 632–632
+Further,OriginalArithmetic.full_distributivity_iff,788,2155,Further/Solution.lean,63,Further/Challenge.lean,45,,,F012,aaa2322b lines 632–632
+Further,OriginalArithmetic.unique_output_test,793,2180,Further/Solution.lean,88,Further/Challenge.lean,51,,,F014,aaa2fa71 lines 34–37
+Further,OriginalArithmetic.single_output,795,2189,Further/Solution.lean,97,Further/Challenge.lean,54,,,F016,aaa2fa71 lines 49–50
+Further,OriginalArithmetic.transported_laws_iff,797,2196,Further/Solution.lean,104,Further/Challenge.lean,57,,,F015,aaa2fa71 lines 38–42
+Further,OriginalArithmetic.real_arithmetic_dichotomy,802,2216,Further/Solution.lean,124,Further/Challenge.lean,63,,,F037 F038,"5091a1bc lines 1–1, 9a8eef42 lines 10–11"
+Further,OriginalArithmetic.difference_law,806,2237,Further/Solution.lean,145,Further/Challenge.lean,68,,,F039,9a8eef42 lines 12–12
+Further,OriginalArithmetic.displayed_quadratic,809,2245,Further/Solution.lean,153,Further/Challenge.lean,72,,,F055,de0cf5b7 lines 35–35
+Further,OriginalSpirals.equal_radius_iff,820,2276,Further/Solution.lean,184,Further/Challenge.lean,86,,,F051,76fa73e7 lines 11–11
+Further,OriginalSpirals.four_at_one_parameter,823,2288,Further/Solution.lean,196,Further/Challenge.lean,90,,,F049,76fa73e7 lines 6–11
+Further,OriginalSpirals.four_intersection_criterion,831,2300,Further/Solution.lean,208,Further/Challenge.lean,99,,,F050,76fa73e7 lines 6–11
+Further,OriginalSpirals.first_law_consequence,837,2322,Further/Solution.lean,230,Further/Challenge.lean,106,,,F057 F060,"cf607ffb lines 1–1, 7245c837 lines 1–1"
+Further,OriginalSpirals.second_law_consequence,840,2334,Further/Solution.lean,242,Further/Challenge.lean,110,,,F058 F061,"cf607ffb lines 1–1, 7245c837 lines 1–1"
+Further,Elastic.FurtherReadings.all_products_equivalent,848,2348,Further/Solution.lean,256,Further/Challenge.lean,121,,,F035,736fe667 lines 8–16
+Further,Elastic.FurtherReadings.branches_agree,851,2359,Further/Solution.lean,267,Further/Challenge.lean,125,,,F036,736fe667 lines 27–30
+Further,Elastic.FurtherReadings.unobserved_successor,852,2364,Further/Solution.lean,272,Further/Challenge.lean,127,,,F047,02b3912b lines 34–44
+Further,Elastic.FurtherReadings.parameter_independent,854,2374,Further/Solution.lean,282,Further/Challenge.lean,130,,,F048,e2b1a009 lines 32–38
+Further,Elastic.FurtherReadings.pointwise_bound,858,2388,Further/Solution.lean,296,Further/Challenge.lean,135,,,F065,8ad98fbb lines 25–29
+Further,Elastic.FurtherReadings.free_offset,860,2394,Further/Solution.lean,302,Further/Challenge.lean,138,,,F068,4b4e9de1 lines 27–33
+Further,Elastic.TheChart.zeroSetting,872,2412,Further/Solution.lean,320,Further/Challenge.lean,153,,,F073,650b0294 lines 20–22
+Further,Elastic.TheChart.phase,873,2421,Further/Solution.lean,329,Further/Challenge.lean,155,,,F070,650b0294 lines 14–14
+Further,Elastic.TheChart.envelope,875,2427,Further/Solution.lean,335,Further/Challenge.lean,158,,,F078,650b0294 lines 21–22
+Further,Elastic.TheChart.strictlyRises,878,2437,Further/Solution.lean,345,Further/Challenge.lean,162,,,F071,650b0294 lines 14–14
+Further,Elastic.TheChart.logarithmicBand,880,2445,Further/Solution.lean,353,Further/Challenge.lean,165,,,F079,650b0294 lines 25–27
+Further,Elastic.TheChart.smallIndices,884,2460,Further/Solution.lean,368,Further/Challenge.lean,170,,,F074,650b0294 lines 20–22
+Further,Elastic.TheChart.outerIndices,887,2466,Further/Solution.lean,374,Further/Challenge.lean,174,,,F075,650b0294 lines 20–22
+Further,Elastic.TheChart.switchingIndices,890,2478,Further/Solution.lean,386,Further/Challenge.lean,178,,,F076,650b0294 lines 20–22
+Further,Elastic.TheChart.realEquality,892,2486,Further/Solution.lean,394,Further/Challenge.lean,181,,,F077,650b0294 lines 20–22
+Further,Elastic.TheChart.stepCrossing,894,2516,Further/Solution.lean,424,Further/Challenge.lean,184,,,F080,650b0294 lines 80–84
+Further,Elastic.TheChart.noGridEquality,897,2523,Further/Solution.lean,431,Further/Challenge.lean,188,,,F081,650b0294 lines 80–84
+Further,Elastic.TheChart.doubling,899,2544,Further/Solution.lean,452,Further/Challenge.lean,191,,,F067,d6f37c2f lines 4–4
+Further,Elastic.SpiralTable.growth,910,2563,Further/Solution.lean,471,Further/Challenge.lean,205,,,F088,b0019f07 lines 55–60
+Further,Elastic.SpiralTable.printedPairs,912,2581,Further/Solution.lean,489,Further/Challenge.lean,208,,,F084 F085 F086,"b0019f07 lines 18–19, b0019f07 lines 24–25, b0019f07 lines 30–31"
+Further,Elastic.SpiralTable.reportedErrors,918,2591,Further/Solution.lean,499,Further/Challenge.lean,215,,,F089,b0019f07 lines 60–60
+Further,Elastic.SpiralTable.rmsOrder,925,2599,Further/Solution.lean,507,Further/Challenge.lean,223,,,F090,b0019f07 lines 70–71
+Further,Elastic.SpiralTable.colourRange,929,2604,Further/Solution.lean,512,Further/Challenge.lean,228,,,F083,fc4a83da lines 4–4
