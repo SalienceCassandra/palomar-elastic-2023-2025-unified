@@ -1,0 +1,22 @@
+name: Palomar full verification for all 230 results
+on:
+  push:
+    branches: [palomar-check-062f474a]
+    paths: [.github/workflows/verify.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.repository == 'SalienceCassandra/palomar-elastic-2023-2025-unified'
+    name: Check all 230 statements
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@7bed2344ec58b90a2dd1e6afc738daaee4c937f5
+    with:
+      repository: SalienceCassandra/palomar-elastic-2023-2025-unified
+      commit: "062f474a3218a8bb22bfac5571afbd384f8cbf86"
+      pipeline_commit: "7bed2344ec58b90a2dd1e6afc738daaee4c937f5"
+      request_id: elastic230v1
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","formalization_metadata_path":"formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
